@@ -1,6 +1,6 @@
 {
-  "version": "0.7.5",
-  "notes": "Importar de nuevo un archivo lo trae limpio",
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.7.5/XtremeVideoEdition-update-0.7.5.zip",
-  "sha256": "d284c465c91ce9210e0ba4dea7913bdd2f446f155c0399079be41181a0b2988a"
+  "version": "0.8.0",
+  "notes": "Pistas Vx con su Ax, añadir pista",
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.8.0/XtremeVideoEdition-update-0.8.0.zip",
+  "sha256": "4e751bbf33b0ea96a1209bc828a6005387a92cee6556a966d1bae0a704edd969"
 }
