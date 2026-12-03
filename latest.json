@@ -1,7 +1,7 @@
 {
-  "version": "0.9.3",
-  "notes": "Posición libre en V1 tipo VEGAS: deja huecos y coloca los clips en cualquier punto (también al inicio); el solape con el vecino es la transición. Preajustes de curva de color (contraste, curva S, sombras/luces, mate, negativo) en el desplegable de Curvas.",
+  "version": "0.9.4",
+  "notes": "Imágenes en V1 junto a vídeos · Vista previa emergente (⧉) · Seleccionar hasta el final (Z) · Copiar/pegar clips (Ctrl+C/V) · Nombre de proyecto · Estado de la IA en la barra · Previsualización de la IA solo con lo afectado · Avisos con fecha y hora",
   "date": "2026-12-04",
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.9.3/XtremeVideoEdition-update-0.9.3.zip",
-  "sha256": "909ae13fc9be7ea11f52b0679e842e8146010fee2121df55001b28cb6e675678"
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.9.4/XtremeVideoEdition-update-0.9.4.zip",
+  "sha256": "41411172d8fa51c6dd92346eafe3aade610e47dacabf36427e47e559c69525ba"
 }
