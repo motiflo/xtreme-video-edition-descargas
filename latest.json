@@ -1,6 +1,6 @@
 {
-  "version": "0.5.2",
-  "notes": "Probar modelos prueba todos y deja solo los disponibles",
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.5.2/XtremeVideoEdition-update-0.5.2.zip",
-  "sha256": "22356eb3be67556f987081670335bbefefb0e9bce2896b51946e0184e08b5f11"
+  "version": "0.5.3",
+  "notes": "La IA usa el clip seleccionado",
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.5.3/XtremeVideoEdition-update-0.5.3.zip",
+  "sha256": "a9caa9c8b156c670ffd3d9b30e566a16a29c454b7b65381b12a1d23e9e1a64bf"
 }
