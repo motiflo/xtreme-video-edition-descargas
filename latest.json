@@ -1,6 +1,6 @@
 {
-  "version": "0.8.0",
-  "notes": "Pistas Vx con su Ax, añadir pista",
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.8.0/XtremeVideoEdition-update-0.8.0.zip",
-  "sha256": "4e751bbf33b0ea96a1209bc828a6005387a92cee6556a966d1bae0a704edd969"
+  "version": "0.8.1",
+  "notes": "Reencuadre IA al pasar a 9:16",
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.8.1/XtremeVideoEdition-update-0.8.1.zip",
+  "sha256": "80655e3e17b1a7fe7e082129ea382630e589e8b855c58ddc5c5e2d36493b566d"
 }
