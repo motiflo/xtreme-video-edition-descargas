@@ -1,6 +1,6 @@
 {
-  "version": "0.5.0",
-  "notes": "Capas de vídeo V2-V4 y capas de imágenes",
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.5.0/XtremeVideoEdition-update-0.5.0.zip",
-  "sha256": "7509f86a2445daa749732d83d600129977bafc61e15764cdd2eaf8160f6d759b"
+  "version": "0.5.1",
+  "notes": "Enlaces externos se abren en el navegador del sistema",
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.5.1/XtremeVideoEdition-update-0.5.1.zip",
+  "sha256": "7738a3999c6aa71d2d3a151b0e57ffc8e6db2a7a9f00d6f34b2cccfae6b52144"
 }
