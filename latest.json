@@ -1,6 +1,6 @@
 {
-  "version": "0.5.1",
-  "notes": "Enlaces externos se abren en el navegador del sistema",
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.5.1/XtremeVideoEdition-update-0.5.1.zip",
-  "sha256": "7738a3999c6aa71d2d3a151b0e57ffc8e6db2a7a9f00d6f34b2cccfae6b52144"
+  "version": "0.5.2",
+  "notes": "Probar modelos prueba todos y deja solo los disponibles",
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.5.2/XtremeVideoEdition-update-0.5.2.zip",
+  "sha256": "22356eb3be67556f987081670335bbefefb0e9bce2896b51946e0184e08b5f11"
 }
