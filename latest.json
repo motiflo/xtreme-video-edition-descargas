@@ -1,6 +1,6 @@
 {
-  "version": "0.5.4",
-  "notes": "Autoguardado y restauración del proyecto",
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.5.4/XtremeVideoEdition-update-0.5.4.zip",
-  "sha256": "0eca26924f8c48d452c8d43c4cbacd9ceea8f20dd1977f22d0af64150f99362a"
+  "version": "0.6.0",
+  "notes": "Transiciones en vista previa, IA propone transiciones y color, color por clip con preajustes",
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.6.0/XtremeVideoEdition-update-0.6.0.zip",
+  "sha256": "ae699a1ef6e0e20e42a1b2574b0c55ba120a61ce9d74a6e8e875838bf09bb1b8"
 }
