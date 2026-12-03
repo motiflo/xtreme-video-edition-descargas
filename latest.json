@@ -1,7 +1,7 @@
 {
-  "version": "0.9.2",
-  "notes": "Curvas de color por clip (RGB y por canal, con puntos arrastrables); previsualización de la IA en ventana aparte; progreso con tiempos estimados al exportar; proveedores plegables con recuento de modelos; panel Asistente a altura completa y paneles plegables; aviso con la fecha de publicación y de \"actualizado a la versión X\" tras reiniciar.",
+  "version": "0.9.3",
+  "notes": "Posición libre en V1 tipo VEGAS: deja huecos y coloca los clips en cualquier punto (también al inicio); el solape con el vecino es la transición. Preajustes de curva de color (contraste, curva S, sombras/luces, mate, negativo) en el desplegable de Curvas.",
   "date": "2026-12-04",
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.9.2/XtremeVideoEdition-update-0.9.2.zip",
-  "sha256": "ca98f5ed616302d5487121328559cca8f10f46b3c3f26788f6785a8a1b9628fe"
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.9.3/XtremeVideoEdition-update-0.9.3.zip",
+  "sha256": "909ae13fc9be7ea11f52b0679e842e8146010fee2121df55001b28cb6e675678"
 }
