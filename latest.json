@@ -1,6 +1,6 @@
 {
-  "version": "0.7.2",
-  "notes": "Mover videos a cualquier Vx arrastrando",
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.7.2/XtremeVideoEdition-update-0.7.2.zip",
-  "sha256": "24817cc465e325c57f7b7dcb2b6fce990959135a16e86568af8d3f2e9feb1041"
+  "version": "0.7.3",
+  "notes": "Arreglos: cortes IA solo en el clip, limpieza al vaciar V1, Nuevo proyecto",
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.7.3/XtremeVideoEdition-update-0.7.3.zip",
+  "sha256": "d660877962c34287925274b753b2ff1ff9025a8d507c538c86cf22b91296c134"
 }
