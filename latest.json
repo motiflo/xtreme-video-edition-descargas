@@ -1,7 +1,7 @@
 {
-  "version": "0.9.5",
-  "notes": "Línea de opacidad con keyframes en los clips (tipo VEGAS) · Importación con contador, porcentaje y tiempo estimado · Selección múltiple de medios (Ctrl+clic) con análisis por lotes y montaje conjunto · Estilo de referencia desde enlace de YouTube o archivo (gratis, máx. 8 h/día)",
+  "version": "0.9.6",
+  "notes": "Previsualiza los \"Mejores momentos\" de la IA en el visor con un clic antes de añadirlos (la línea de tiempo no se toca); el botón ＋ añade el corte",
   "date": "2026-12-04",
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.9.5/XtremeVideoEdition-update-0.9.5.zip",
-  "sha256": "0a52d55d066ee230e85f5f21dcc059ad3472829c9cb7d3fc4712aea5f2b8344d"
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.9.6/XtremeVideoEdition-update-0.9.6.zip",
+  "sha256": "d85f6d7708f25a999eec6692e5a8c7ab0629560bf9b24fecdafdec63046c80f1"
 }
