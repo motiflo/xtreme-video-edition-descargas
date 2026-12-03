@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0",
-  "notes": "Primera versión: medios, vista previa, timeline, IA (Gemini y Groq), exportación MP4.",
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.1.0/XtremeVideoEdition-update-0.1.0.zip",
-  "sha256": "404f2e6e39dd631caa18903a36345b663fdc261bd3d558f8f3c585a8163f626a"
+  "version": "0.2.0",
+  "notes": "Formato 16:9 y 9:16 con botón de cambio automático, cámara lenta, transiciones simples (y misma para todo el proyecto), girar y recortar fotogramas.",
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.2.0/XtremeVideoEdition-update-0.2.0.zip",
+  "sha256": "56402c5ac8ed95c4ae6be421177bd6f52e327b516345c31aa6c8faf6db9ea4c1"
 }
