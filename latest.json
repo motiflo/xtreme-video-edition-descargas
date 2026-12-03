@@ -1,6 +1,6 @@
 {
-  "version": "0.3.0",
-  "notes": "Arrastra archivos del Explorador directamente a las pistas y separa el audio del vídeo (pista A2 libre, reunir audio).",
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.3.0/XtremeVideoEdition-update-0.3.0.zip",
-  "sha256": "c6b6bd434cb22e80e056f8141efb22e33ab8582fd65d36b8bc79b4bf63521e8e"
+  "version": "0.4.0",
+  "notes": "Arreglo del actualizador: ahora aplica la actualización de verdad y muestra un botón para reiniciar.",
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.4.0/XtremeVideoEdition-update-0.4.0.zip",
+  "sha256": "446b9bed1d0335c492de628613969e2ff1215ecad5c5ab42e56c13d81600ea61"
 }
