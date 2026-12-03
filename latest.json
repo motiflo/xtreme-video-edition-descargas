@@ -1,6 +1,6 @@
 {
-  "version": "0.8.4",
-  "notes": "Previsualización real de propuestas de la IA",
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.8.4/XtremeVideoEdition-update-0.8.4.zip",
-  "sha256": "9152da80acf8b80afe743e175e8b9befe6b10b83ec7cbe1512045d43229a31ac"
+  "version": "0.9.0",
+  "notes": "Solape tipo VEGAS en V1, importar carpeta, notas y hover",
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.9.0/XtremeVideoEdition-update-0.9.0.zip",
+  "sha256": "8d1980352391b9db9efca15bb10520fedd7bd9e654bd366cfbd111d6644fc143"
 }
