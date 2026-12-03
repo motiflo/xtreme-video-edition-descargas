@@ -1,6 +1,6 @@
 {
-  "version": "0.2.0",
-  "notes": "Formato 16:9 y 9:16 con botón de cambio automático, cámara lenta, transiciones simples (y misma para todo el proyecto), girar y recortar fotogramas.",
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.2.0/XtremeVideoEdition-update-0.2.0.zip",
-  "sha256": "56402c5ac8ed95c4ae6be421177bd6f52e327b516345c31aa6c8faf6db9ea4c1"
+  "version": "0.3.0",
+  "notes": "Arrastra archivos del Explorador directamente a las pistas y separa el audio del vídeo (pista A2 libre, reunir audio).",
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.3.0/XtremeVideoEdition-update-0.3.0.zip",
+  "sha256": "c6b6bd434cb22e80e056f8141efb22e33ab8582fd65d36b8bc79b4bf63521e8e"
 }
