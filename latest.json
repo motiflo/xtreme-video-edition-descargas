@@ -1,6 +1,6 @@
 {
-  "version": "0.7.0",
-  "notes": "Arreglo prueba de modelos Groq, OpenRouter, fecha de última prueba",
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.7.0/XtremeVideoEdition-update-0.7.0.zip",
-  "sha256": "f29f20cd5fbd537779b6365ccded20a80b7264981e967138cbeef7a47aede52a"
+  "version": "0.7.1",
+  "notes": "Menu de boton derecho con opciones de IA",
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.7.1/XtremeVideoEdition-update-0.7.1.zip",
+  "sha256": "01a53d6407f305a00ed08d7e86887fcb1bd631e87c88e1525f2131be42bbc793"
 }
