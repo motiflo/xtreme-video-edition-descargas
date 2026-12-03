@@ -1,6 +1,6 @@
 {
-  "version": "0.6.1",
-  "notes": "Pista en Archivo seleccionado y versión en la barra de título",
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.6.1/XtremeVideoEdition-update-0.6.1.zip",
-  "sha256": "1079230bfddcb697430ee1c5f8de213fe89fe776f8c98941ca76482d1ceec866"
+  "version": "0.7.0",
+  "notes": "Arreglo prueba de modelos Groq, OpenRouter, fecha de última prueba",
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.7.0/XtremeVideoEdition-update-0.7.0.zip",
+  "sha256": "f29f20cd5fbd537779b6365ccded20a80b7264981e967138cbeef7a47aede52a"
 }
