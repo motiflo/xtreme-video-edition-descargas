@@ -1,7 +1,7 @@
 {
-  "version": "0.9.4",
-  "notes": "Imágenes en V1 junto a vídeos · Vista previa emergente (⧉) · Seleccionar hasta el final (Z) · Copiar/pegar clips (Ctrl+C/V) · Nombre de proyecto · Estado de la IA en la barra · Previsualización de la IA solo con lo afectado · Avisos con fecha y hora",
+  "version": "0.9.5",
+  "notes": "Línea de opacidad con keyframes en los clips (tipo VEGAS) · Importación con contador, porcentaje y tiempo estimado · Selección múltiple de medios (Ctrl+clic) con análisis por lotes y montaje conjunto · Estilo de referencia desde enlace de YouTube o archivo (gratis, máx. 8 h/día)",
   "date": "2026-12-04",
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.9.4/XtremeVideoEdition-update-0.9.4.zip",
-  "sha256": "41411172d8fa51c6dd92346eafe3aade610e47dacabf36427e47e559c69525ba"
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.9.5/XtremeVideoEdition-update-0.9.5.zip",
+  "sha256": "0a52d55d066ee230e85f5f21dcc059ad3472829c9cb7d3fc4712aea5f2b8344d"
 }
