@@ -1,8 +1,8 @@
 {
-  "version": "0.12.6",
-  "notes": "- **Transición superpuesta tipo VEGAS**: la zona de cruce entre dos clips (solape real en la misma pista) ahora dibuja las dos curvas de fundido cruzado, con la duración en segundos (\"3,59\") en vídeo y en audio, y en el audio con zona rayada. Arrastra el **borde izquierdo** de la zona para cambiar la duración: el clip entrante empieza antes y descubre su cabeza (sin mover el resto) o se acorta; se ve \"Cruce X s\" mientras arrastras. La duración también se sigue pudiendo cambiar arrastrando ",
-  "date": "2026-12-04T11:30:30.639Z",
-  "bytes": 122016,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.6/XtremeVideoEdition-update-0.12.6.zip",
-  "sha256": "9d77cb375ab2985e795772b6d9644ddb3f5153dd64756d9608e96159f48cbbdb"
+  "version": "0.12.7",
+  "notes": "- **Vista previa ampliada a toda la ventana**: el vídeo de la ventana \"Vista previa\" escala para ocupar todo el área disponible manteniendo la proporción (antes se quedaba pequeño en el centro con bordes negros enormes). Además se envía a mayor resolución (hasta 3×, ~1280 px de ancho) para que no se vea borroso al ampliar. ",
+  "date": "2026-12-04T11:33:09.233Z",
+  "bytes": 122062,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.7/XtremeVideoEdition-update-0.12.7.zip",
+  "sha256": "5b405f83cf9a9b95a3b9488e01d77e4b7b2ffca1cc33222d5f88421ee376c826"
 }
