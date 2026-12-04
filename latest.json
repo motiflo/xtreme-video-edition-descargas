@@ -1,8 +1,8 @@
 {
-  "version": "0.12.9",
-  "notes": "- **Selector de fps y resolución en la ventana de vista previa grande**: abajo a la derecha hay \"fps\" (10, 15, 24, 30, 60) y \"resolución\" (640, 960, 1280, 1920 px de ancho). Más fps = movimiento más fluido; menos fps o menos resolución = menos carga si va a tirones. Se recuerda entre sesiones (por defecto 15 fps y 1280 px). ",
-  "date": "2026-12-04T11:45:46.928Z",
-  "bytes": 122762,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.9/XtremeVideoEdition-update-0.12.9.zip",
-  "sha256": "bf937deb886dd5ba8b795dc6e460b16b843cda873d31279f1dafb63ecdd2ba38"
+  "version": "0.12.10",
+  "notes": "- **Velocidad al estirar o acortar el clip (Ctrl + arrastrar el borde)**: como en VEGAS, arrastrar el borde de un clip recorta, y con **Ctrl** pulsado cambia la velocidad: estirar = cámara lenta, acortar = rápido, mostrando el porcentaje junto al cursor (\"Velocidad 67 % (cámara lenta)\"). El tramo de vídeo no cambia, solo su duración (velocidad de 10 % a 800 %, con imán a 100 %). El borde izquierdo mantiene fijo el final del clip. La velocidad personalizada aparece en el desplegable Velocid",
+  "date": "2026-12-04T11:49:28.159Z",
+  "bytes": 123957,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.10/XtremeVideoEdition-update-0.12.10.zip",
+  "sha256": "f767afbd4158829d470982816a3e60a88b23751321f020c38c476e2a193fa379"
 }
