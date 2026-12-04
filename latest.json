@@ -1,8 +1,8 @@
 {
-  "version": "0.12.1",
-  "notes": "Menú del clip agrupado y Encuadre y zoom",
-  "date": "2026-12-04T10:39:13.361Z",
-  "bytes": 113108,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.1/XtremeVideoEdition-update-0.12.1.zip",
-  "sha256": "2fd691e667ea3eda72509530cf44231c99850381b69e95acb61c83d63eea69a3"
+  "version": "0.12.2",
+  "notes": "Montaje automático: solo analizados, proponer tras lote e instrucciones con IA; Encuadre en paralelo y preajuste por fotograma",
+  "date": "2026-12-04T11:07:36.984Z",
+  "bytes": 114367,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.2/XtremeVideoEdition-update-0.12.2.zip",
+  "sha256": "b09188a5bea6909c7dd9a0a167fd83f2346f6296e88ba2f4e51a383a2d1010d0"
 }
