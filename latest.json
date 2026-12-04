@@ -1,8 +1,8 @@
 {
-  "version": "0.11.5",
-  "notes": "Los análisis, transcripciones y reencuadres de IA se guardan por vídeo y se reutilizan al importar en cualquier proyecto nuevo.",
-  "date": "2026-12-04T09:11:40.151Z",
-  "bytes": 103147,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.11.5/XtremeVideoEdition-update-0.11.5.zip",
-  "sha256": "c180fd25be0e72d4fff4690628579e1bf1ada750186003b008ac1937405c3a4c"
+  "version": "0.11.6",
+  "notes": "Los prompts personalizados muestran la fecha y hora de la última vez que se guardaron.",
+  "date": "2026-12-04T09:24:56.216Z",
+  "bytes": 103406,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.11.6/XtremeVideoEdition-update-0.11.6.zip",
+  "sha256": "3c8916e332b1a9f1d22538c23498ac6de478188e9f66aa7aa01ffe9c8b584316"
 }
