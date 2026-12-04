@@ -1,8 +1,8 @@
 {
-  "version": "0.10.2",
-  "notes": "El aviso de actualización muestra la hora real de publicación en hora local (antes inventaba las 01:00) y el tamaño de la descarga en MB.",
-  "date": "2026-12-04T07:02:50.458Z",
-  "bytes": 81325,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.10.2/XtremeVideoEdition-update-0.10.2.zip",
-  "sha256": "55fffb52d9a8909be49230fc1113e12a2dbea0bed1d8bcaea75d95b68504a52c"
+  "version": "0.10.3",
+  "notes": "La biblioteca de estilos se abre en una ventana aparte (botón 🗗 Ventana): buscar, ordenar, ver detalle, activar, renombrar, borrar y añadir por YouTube o archivo, sincronizada con la ventana principal.",
+  "date": "2026-12-04T07:16:44.253Z",
+  "bytes": 84978,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.10.3/XtremeVideoEdition-update-0.10.3.zip",
+  "sha256": "7dfaa64b1a074c0bb4f5322758277ebd2a51fa4bf894c52f07b127555d17eb07"
 }
