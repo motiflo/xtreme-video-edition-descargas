@@ -1,8 +1,8 @@
 {
-  "version": "0.12.13",
-  "notes": "- **Corrección del cambio de formato (16:9 ↔ 9:16)**: al reencuadrar con la IA, los clips cuyo sujeto ocupaba mucho ancho (o alto) quedaban con \"Ajustar\" (barras) y se veían pequeños en horizontal dentro del marco vertical. Ahora TODOS los clips rellenan el nuevo formato, centrados en el sujeto principal que detecta la IA (ajustable por clip con \"Ajustar\"). Los ajustes por defecto de Configuración siguen respetándose si no hay datos de la IA. ",
-  "date": "2026-12-04T12:13:09.628Z",
-  "bytes": 126876,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.13/XtremeVideoEdition-update-0.12.13.zip",
-  "sha256": "6d383570e2328659ffb197bfaad8b210d77c4d204f84fb97fa284d33683858a6"
+  "version": "0.12.14",
+  "notes": "- **Pistas con M y S, como VEGAS**: cada pista (V1 a V4, A1 a A4 y Sub) tiene en su cabecera un botón **M** y, salvo Sub, un botón **S**. En pistas de vídeo, M la oculta (no se ve en la vista previa ni se exporta; en V1 sale negro, el audio sigue). En pistas de audio, M la silencia (no suena ni se exporta). **S** (solo) deja solo esa pista del mismo tipo y apaga las demás. Una pista apagada se tinta de azul y sus clips se atenúan; M se ve en azul y S en amarillo. - Se guarda en el proyecto ",
+  "date": "2026-12-04T12:24:37.957Z",
+  "bytes": 128613,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.14/XtremeVideoEdition-update-0.12.14.zip",
+  "sha256": "569624dd7f713f80912137eaa77f6ea9be028502e62646f29859d828ae0fc6e4"
 }
