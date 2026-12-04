@@ -1,8 +1,8 @@
 {
-  "version": "0.12.40",
-  "notes": "v0.12.40 — Marca la zona a pixelar arrastrando  - En la Preview de «Pixelar o difuminar una zona» dibujas el rectángulo sobre el Antes (arrastra), lo mueves o lo cambias de tamaño desde la esquina. El Después pixelea solo esa zona y «Aplicar al clip con esta variante» aplica exactamente ese rectángulo: lo que ves es lo que se exporta.  **Cómo actualizar**: la app avisa sola al abrirla (Ajustes → Buscar actualizaciones). Si no, descarga el ZIP portable de abajo y descomprímelo donde",
-  "date": "2026-12-04T22:26:21.452Z",
-  "bytes": 193628,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.40/XtremeVideoEdition-update-0.12.40.zip",
-  "sha256": "d6f6c27ed87540468afd418a975d08496a4cb2895a9a2d44d0e35465602ddc23"
+  "version": "0.12.41",
+  "notes": "v0.12.41 — Exportación por tramos con transiciones + panel sin huecos  - La exportación por tramos ya funciona aunque todo esté solapado: corta donde solo se ve un clip (entre transición y transición), con corte exacto al fotograma y unión sin recodificar. Cada tramo abre 1-2 orígenes en vez de todos: la memoria de FFmpeg baja de >1,8 GB a ~0,5 GB (medido con 7 orígenes 1080p50 a 20 Mbps, salida 1080x1920@60). En PCs de 8 GB se acaba la paginación que frenaba la exportación. - Panel ",
+  "date": "2026-12-04T22:47:27.989Z",
+  "bytes": 194695,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.41/XtremeVideoEdition-update-0.12.41.zip",
+  "sha256": "346ba7ecc5dbc16814a73142142dcfd719f69ddc542f94fb505a08f3767a1866"
 }
