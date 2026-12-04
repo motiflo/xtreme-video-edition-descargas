@@ -1,8 +1,8 @@
 {
-  "version": "0.12.17",
-  "notes": "- **Importar audio generado se ajusta al montaje**: si el audio dura más que el montaje, se recorta automáticamente al final del montaje con un fundido de salida de 2 s (casilla en la ventana, activada por defecto y recordada). Si dura menos, avisa de cuántos segundos faltan. El aviso sale en el registro con las duraciones. - **El prompt insiste en la duración**: los dos prompts terminan con un requisito obligatorio con la duración exacta y un final limpio (último acorde o golpe y fundido ",
-  "date": "2026-12-04T13:35:38.992Z",
-  "bytes": 134358,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.17/XtremeVideoEdition-update-0.12.17.zip",
-  "sha256": "f2553fa7919a8a357ff9bb1ec154a77df64df71b25b59dc6d91a416ff1bfb4d5"
+  "version": "0.12.18",
+  "notes": "- **Guía azul de alineación entre pistas (como VEGAS)**: al arrastrar un clip de vídeo, de audio o una capa, aparece una línea vertical azul que cruza todas las pistas en el punto donde su inicio o su final se alinea con el inicio o el final de un clip de CUALQUIER pista, con el cursor o con el 0. Suelta ahí y queda sincronizado. Antes el imán solo miraba los clips de V1 y solo el inicio. - Al recortar por la derecha un clip de audio o una capa, el final también se imanta a esos puntos (c",
+  "date": "2026-12-04T13:45:24.993Z",
+  "bytes": 135046,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.18/XtremeVideoEdition-update-0.12.18.zip",
+  "sha256": "3a5fd4294141daacd376855271af345f4cdfcee749015a1d2dd68c4956f5604e"
 }
