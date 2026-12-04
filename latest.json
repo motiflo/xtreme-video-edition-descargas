@@ -1,8 +1,8 @@
 {
-  "version": "0.12.35",
-  "notes": "- **Biblioteca de efectos**: pestaña «Efectos» junto a «Medios» con 8 efectos, cada uno con su ejemplo Antes/Después animado. Arrástralos sobre un clip de V1 (o sobre la vista previa) o pulsa «Aplicar al clip seleccionado». - Efectos: viñeta, nitidez, desenfoque, looks de color (7), grano, zoom lento, espejo y pixelar/difuminar zona (rectángulo que se mueve y redimensiona sobre la vista previa). - En el inspector del clip: «Efectos del clip» con intensidad/parámetros de cada uno, �",
-  "date": "2026-12-04T17:49:00.830Z",
-  "bytes": 185624,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.35/XtremeVideoEdition-update-0.12.35.zip",
-  "sha256": "0b3b8a74559c44c0f1b21f7fd8d3d801dd550dde2ada9286cd6d9c4791092be6"
+  "version": "0.12.36",
+  "notes": "- **Ejemplos con tu clip**: con un clip seleccionado, las miniaturas Antes/Después de cada efecto usan un fotograma de ese clip (sin clip, el dibujo de ejemplo). Se ve «Antes (tu clip)». - **5 efectos nuevos** (13 en total): reducir ruido, glitch RGB (fijo o a golpes), estela de movimiento, negativo y quitar fondo verde/azul. - **Efectos en capas (V2-V4)**: quitar fondo verde/azul, reducir ruido, negativo, nitidez, desenfoque, looks de color y grano se arrastran también sobre una capa. En ca",
+  "date": "2026-12-04T17:59:11.069Z",
+  "bytes": 187826,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.36/XtremeVideoEdition-update-0.12.36.zip",
+  "sha256": "d49d6b08795f452f63978644ef91114ba13237dc87bf2cdde7794c3d092b4b10"
 }
