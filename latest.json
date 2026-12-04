@@ -1,7 +1,7 @@
 {
-  "version": "0.10.0",
-  "notes": "Biblioteca de estilos de referencia (varios, con nombre, YouTube o archivo, guardados en datos) y asistente de Montaje automático: elige vídeos y estilo, la IA analiza y deja el proyecto montado en la línea de tiempo listo para retocar.",
+  "version": "0.10.1",
+  "notes": "Modelos Gemini limpiados (sin generadores de imagen/música/vídeo ni voz; orden por cuota gratis; los muertos no se reprueban) y lista de vídeos del Montaje automático con miniatura, resumen y mejores momentos reproducibles.",
   "date": "2026-12-04",
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.10.0/XtremeVideoEdition-update-0.10.0.zip",
-  "sha256": "8cd876a640f07e75af40345d82fff614e87225e4d0c04a75b1714d1aebd3fef5"
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.10.1/XtremeVideoEdition-update-0.10.1.zip",
+  "sha256": "423e0a13ea3063add31704e1920a2d9b9c456f2016e7672a1c95db0bfa07d137"
 }
