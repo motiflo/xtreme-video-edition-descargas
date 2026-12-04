@@ -1,8 +1,8 @@
 {
-  "version": "0.12.16",
-  "notes": "- **Prompt de música y efectos mejorado**: ahora el modelo recibe la línea de tiempo REAL del montaje (duración total, cada tramo con su inicio, fin y duración, velocidad, transiciones y ritmo de cortes) y los momentos clave del análisis (mejores momentos, escenas, tramos flojos y frases con gol o exclamación) ya situados en el tiempo del montaje. - **La duración de la música coincide con el montaje**: se fuerza a la duración total real y el prompt empieza indicándola (inglés y castel",
-  "date": "2026-12-04T13:12:10.933Z",
-  "bytes": 133545,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.16/XtremeVideoEdition-update-0.12.16.zip",
-  "sha256": "bbb285a8c2a263bb2d2129fccc1c9a807399b9f3982ee71a09c2179723084d97"
+  "version": "0.12.17",
+  "notes": "- **Importar audio generado se ajusta al montaje**: si el audio dura más que el montaje, se recorta automáticamente al final del montaje con un fundido de salida de 2 s (casilla en la ventana, activada por defecto y recordada). Si dura menos, avisa de cuántos segundos faltan. El aviso sale en el registro con las duraciones. - **El prompt insiste en la duración**: los dos prompts terminan con un requisito obligatorio con la duración exacta y un final limpio (último acorde o golpe y fundido ",
+  "date": "2026-12-04T13:35:38.992Z",
+  "bytes": 134358,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.17/XtremeVideoEdition-update-0.12.17.zip",
+  "sha256": "f2553fa7919a8a357ff9bb1ec154a77df64df71b25b59dc6d91a416ff1bfb4d5"
 }
