@@ -1,8 +1,8 @@
 {
-  "version": "0.12.43",
-  "notes": "v0.12.43 — corrección urgente: el Montaje automático fallaba después de pegar clips.  - Corregido «S.selMulti.includes is not a function»: pegar con Ctrl+V dejaba la selección múltiple en un formato interno incorrecto y el siguiente render (incluido el Montaje automático) fallaba. Ahora la selección múltiple es siempre una lista y se normaliza sola si viene de un estado viejo. - Nuevo test automático que cubre pegar, renderizar, aplicar un montaje y borrar con selección múltiple. ",
-  "date": "2026-12-04T23:00:59.068Z",
-  "bytes": 195660,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.43/XtremeVideoEdition-update-0.12.43.zip",
-  "sha256": "cb44b3d0f1106af265e13393e0f99f4931154d82b4c1585be21898e32b85f9b3"
+  "version": "0.12.44",
+  "notes": "v0.12.44 — copiar y duplicar pistas de audio.  - El menú del botón derecho sobre un clip de audio ya tiene Copiar (Ctrl+C), Pegar en el cursor (Ctrl+V) y Duplicar, igual que los clips de vídeo. - Al pegar, los clips pegados (vídeo, audio o capas) quedan seleccionados, y el audio pegado queda independiente del clip de vídeo del que viniera. - Corregido el fallo del Montaje automático tras pegar (v0.12.43). ",
+  "date": "2026-12-04T23:10:20.447Z",
+  "bytes": 195759,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.44/XtremeVideoEdition-update-0.12.44.zip",
+  "sha256": "45be633c9324171711ee740d2b24417db9e59d7c9e55077a66f3b5db76d862ce"
 }
