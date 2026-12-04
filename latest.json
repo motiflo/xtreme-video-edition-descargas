@@ -1,8 +1,8 @@
 {
-  "version": "0.10.4",
-  "notes": "Las ventanas aparte recuperan el foco al cerrar los selectores de archivo: los diálogos son modales de la ventana que los abre (antes siempre de la principal) y la Biblioteca de estilos vuelve al primer plano tras elegir archivo y mientras analiza.",
-  "date": "2026-12-04T07:24:43.765Z",
-  "bytes": 85193,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.10.4/XtremeVideoEdition-update-0.10.4.zip",
-  "sha256": "af098a44a612cd4c77dc28318273cbb34b54e788c43d089f4f2a960201f538f7"
+  "version": "0.10.5",
+  "notes": "Análisis de estilo detallado (v2): planos, cámara, transiciones con notas, color, audio, texto, estructura y plantilla reproducible; biblioteca por secciones; compatible con estilos guardados. Diálogos modales y foco tras análisis de estilo. Múltiples modelos por tarea con reintentos.",
+  "date": "2026-12-04T07:30:43.237Z",
+  "bytes": 86997,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.10.5/XtremeVideoEdition-update-0.10.5.zip",
+  "sha256": "27ae53fb1a702381fe40a2854e8bc59932f9276fc08acde2ad2ffab5616748f2"
 }
