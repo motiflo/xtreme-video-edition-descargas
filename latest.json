@@ -1,8 +1,8 @@
 {
-  "version": "0.12.41",
-  "notes": "v0.12.41 — Exportación por tramos con transiciones + panel sin huecos  - La exportación por tramos ya funciona aunque todo esté solapado: corta donde solo se ve un clip (entre transición y transición), con corte exacto al fotograma y unión sin recodificar. Cada tramo abre 1-2 orígenes en vez de todos: la memoria de FFmpeg baja de >1,8 GB a ~0,5 GB (medido con 7 orígenes 1080p50 a 20 Mbps, salida 1080x1920@60). En PCs de 8 GB se acaba la paginación que frenaba la exportación. - Panel ",
-  "date": "2026-12-04T22:47:27.989Z",
-  "bytes": 194695,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.41/XtremeVideoEdition-update-0.12.41.zip",
-  "sha256": "346ba7ecc5dbc16814a73142142dcfd719f69ddc542f94fb505a08f3767a1866"
+  "version": "0.12.42",
+  "notes": "v0.12.42 — El Montaje automático explica el estilo elegido  - Bajo el desplegable de estilo ves qué implica (resumen, ritmo, duración de plano, transiciones, color, subtítulos, música, apertura/cierre y su origen: enlace de YouTube o archivo) y qué se usará para generar (estilo + vídeos marcados con su análisis + tu instrucción), antes de pulsar «Proponer instrucciones». Al cambiar de estilo, el prompt de «Ver y editar el prompt» se regenera (si no lo editaste a mano).  **Cómo a",
+  "date": "2026-12-04T22:52:12.384Z",
+  "bytes": 195611,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.42/XtremeVideoEdition-update-0.12.42.zip",
+  "sha256": "6829837af8916f4d15779eba6d657b514795971df220a6802deb9a2066115bca"
 }
