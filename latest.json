@@ -1,8 +1,8 @@
 {
-  "version": "0.12.39",
-  "notes": "- **La Preview se adapta al formato**: Antes y Después se muestran en el formato de salida (9:16 vertical, 16:9 horizontal) con el mismo encuadre que tiene el clip (barras, rellenar o fondo desenfocado). El recuadro ya no es siempre apaisado. - **Look de color y Negativo ya no tiñen las barras negras**: en el formato vertical con clip horizontal, el color se aplica solo a la imagen y las barras siguen negras, también en la exportación. ",
-  "date": "2026-12-04T22:16:02.333Z",
-  "bytes": 192851,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.39/XtremeVideoEdition-update-0.12.39.zip",
-  "sha256": "14dad6249a04ab34298bdc6aaf4de3dfb9c7ef4ff468c6ae6f2b4e4ca3523601"
+  "version": "0.12.40",
+  "notes": "v0.12.40 — Marca la zona a pixelar arrastrando  - En la Preview de «Pixelar o difuminar una zona» dibujas el rectángulo sobre el Antes (arrastra), lo mueves o lo cambias de tamaño desde la esquina. El Después pixelea solo esa zona y «Aplicar al clip con esta variante» aplica exactamente ese rectángulo: lo que ves es lo que se exporta.  **Cómo actualizar**: la app avisa sola al abrirla (Ajustes → Buscar actualizaciones). Si no, descarga el ZIP portable de abajo y descomprímelo donde",
+  "date": "2026-12-04T22:26:21.452Z",
+  "bytes": 193628,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.40/XtremeVideoEdition-update-0.12.40.zip",
+  "sha256": "d6f6c27ed87540468afd418a975d08496a4cb2895a9a2d44d0e35465602ddc23"
 }
