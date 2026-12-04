@@ -1,8 +1,8 @@
 {
-  "version": "0.12.28",
-  "notes": "- **Barra de menú de texto** arriba: Archivo, Editar, Clip, Audio, Vídeo, Exportar, Herramientas y Ayuda, con los atajos visibles y casillas (Imán, Mostrar subtítulos). Cada entrada usa la misma acción que su botón, y los botones siguen donde estaban. Alt + inicial abre cada menú (Alt+A Archivo, Alt+E Editar...). - En Ayuda: Atajos de teclado y Acerca de. Las funciones nuevas se irán añadiendo a sus menús en cada versión. ",
-  "date": "2026-12-04T16:17:49.517Z",
-  "bytes": 159401,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.28/XtremeVideoEdition-update-0.12.28.zip",
-  "sha256": "394239f7cbfe9f298d510559edcfb35d2c612afe71b2592e75e5632c15ad68a2"
+  "version": "0.12.29",
+  "notes": "- **Normalizar el volumen**: al exportar, la app mide cada clip con EBU R128 (loudnorm) y le aplica solo la ganancia necesaria hasta el volumen objetivo (-16 LUFS por defecto; -14, -18 y -23 disponibles). Casilla en la ventana de exportar, en el menú Audio y en Ajustes de audio. En mi prueba un clip de -33 LUFS sale a -16 LUFS. - **Ducking automático de la música**: el audio libre y el de las capas bajan cuando suena la voz de V1 y vuelven suavemente al acabar. Bajada ajustable de 3 a 24 dB (",
+  "date": "2026-12-04T16:25:03.241Z",
+  "bytes": 162738,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.29/XtremeVideoEdition-update-0.12.29.zip",
+  "sha256": "4101a0ffecfc106ad8f066f0f20deeb030814de688ad387d999f8915d2247ef8"
 }
