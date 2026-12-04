@@ -1,8 +1,8 @@
 {
-  "version": "0.12.31",
-  "notes": "- **Títulos y textos animados** para Reels/TikTok: menú Vídeo > Títulos y textos… (o Añadir título en el cursor). Cada título tiene texto (varias líneas), inicio, duración, estilo, animación, posición y tamaño, y aparece como una pieza en la pista T1 de la línea de tiempo (clic para editarlo). - 6 estilos: Clásico (blanco con contorno), Caja negra, Amarillo grande (TikTok), Neón, Minimalista y Cita. 5 animaciones: fundido, deslizar desde abajo, pop con rebote, máquina de escrib",
-  "date": "2026-12-04T16:38:10.164Z",
-  "bytes": 170343,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.31/XtremeVideoEdition-update-0.12.31.zip",
-  "sha256": "401820a7ee0f87cb1fc2bfbd8819382c0e24c6327069d02a19e6b090b11d0fcc"
+  "version": "0.12.32",
+  "notes": "- **Formatos de salida de un clic**: el diálogo Exportar tiene un selector «Formato de salida»: 9:16 (1080x1920, Reels, TikTok, Shorts), 1:1 (1080x1080, cuadrado) y 16:9 (1920x1080, YouTube), o «Igual que el proyecto» (por defecto). El tamaño sigue la calidad elegida (720p, 1080p, 4K = lado corto) y se muestra la salida exacta. - Nuevas entradas en el menú Exportar: Exportar en 9:16, en 1:1 y en 16:9, que abren el diálogo con ese formato elegido. - Si el formato es distinto del proyecto,",
+  "date": "2026-12-04T16:44:14.200Z",
+  "bytes": 171458,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.32/XtremeVideoEdition-update-0.12.32.zip",
+  "sha256": "9179d325d34bd538bc5cfc74394c99e5f71482afab76165c982afcb24fcc9ed4"
 }
