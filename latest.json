@@ -1,8 +1,8 @@
 {
-  "version": "0.12.23",
-  "notes": "- **Grabador de audio del sistema**: botón \"🔴 Grabar audio del sistema\" en el panel de medios. Graba lo que suena en el PC (loopback de Windows, sin instalar nada, sin claves) a WAV o MP3, con medidor de nivel y botones Grabar y Parar. Al parar convierte con FFmpeg, guarda el fichero en datos/grabaciones y lo pone como clip de audio en la pista A2 en la posición del cursor. - La ventana avisa de que se graba TODO el audio del PC (silenciar o cerrar otras apps), avisa si no se oye nada mient",
-  "date": "2026-12-04T14:53:52.632Z",
-  "bytes": 142008,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.23/XtremeVideoEdition-update-0.12.23.zip",
-  "sha256": "5f2c9d1d87ef7769f5dabb1248da96106ac367dd95f6b4a3dd14e32553103b58"
+  "version": "0.12.24",
+  "notes": "- **Exportación con mucha menos memoria y más rápida**: antes un mismo archivo con varios clips se abría UNA vez y se decodificaba entero, guardando fotogramas en memoria para cada clip a la espera de su turno (con clips desordenados la RAM se disparaba). Ahora cada clip abre su propio tramo con salto rápido y solo decodifica lo suyo. En mi prueba (8 clips desordenados, 1080x1920 a 60 fps): pico de memoria de 1785 MB a 507 MB y de 1,19x a 1,66x de velocidad. - **Ahorrar memoria** en la vent",
+  "date": "2026-12-04T15:03:16.391Z",
+  "bytes": 145394,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.24/XtremeVideoEdition-update-0.12.24.zip",
+  "sha256": "966a885c7f20b14dd24ad9d16a36482c70b2628235178ca2760b7e478b9bcf6f"
 }
