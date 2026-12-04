@@ -1,8 +1,8 @@
 {
-  "version": "0.12.14",
-  "notes": "- **Pistas con M y S, como VEGAS**: cada pista (V1 a V4, A1 a A4 y Sub) tiene en su cabecera un botón **M** y, salvo Sub, un botón **S**. En pistas de vídeo, M la oculta (no se ve en la vista previa ni se exporta; en V1 sale negro, el audio sigue). En pistas de audio, M la silencia (no suena ni se exporta). **S** (solo) deja solo esa pista del mismo tipo y apaga las demás. Una pista apagada se tinta de azul y sus clips se atenúan; M se ve en azul y S en amarillo. - Se guarda en el proyecto ",
-  "date": "2026-12-04T12:24:37.957Z",
-  "bytes": 128613,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.14/XtremeVideoEdition-update-0.12.14.zip",
-  "sha256": "569624dd7f713f80912137eaa77f6ea9be028502e62646f29859d828ae0fc6e4"
+  "version": "0.12.15",
+  "notes": "- **🎵 Prompt de música y efectos**: nuevo botón en el panel del asistente IA (junto a Analizar). A partir del análisis, la transcripción y las notas de los vídeos del montaje, el modelo de texto gratis (Gemini, Groq u OpenRouter) escribe un prompt de música (en inglés y en castellano, con BPM y duración) y hasta 8 prompts de efectos de sonido con su momento, más un consejo de mezcla. Cada prompt tiene su botón Copiar, y hay \"Copiar todo\". - **Aviso claro en la app**: la ventana expl",
+  "date": "2026-12-04T13:02:46.896Z",
+  "bytes": 131009,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.15/XtremeVideoEdition-update-0.12.15.zip",
+  "sha256": "b7c77dc58bcaeb622bea7b29c48de86ec388a3841d3b70c4dab28085646d5c83"
 }
