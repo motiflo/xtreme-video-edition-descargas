@@ -1,8 +1,8 @@
 {
-  "version": "0.12.20",
-  "notes": "- **Reordenar pistas arrastrando la cabecera**: arrastra la etiqueta de una pista (V2, V3, V4, A2, A3, A4) y suéltala sobre otra del mismo tipo. Sus clips, capas, M/S y nota se mueven con ella. En vídeo, la pista de más arriba (número mayor) se superpone a las de abajo, así que el orden cambia la composición, también en la exportación. V1 y A1 son la pista principal y no se mueven. - **Notas por pista**: doble clic en la cabecera de cualquier pista para añadir o editar una nota corta (I",
-  "date": "2026-12-04T14:23:07.374Z",
-  "bytes": 137413,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.20/XtremeVideoEdition-update-0.12.20.zip",
-  "sha256": "5f2969b88f675531ad57cadb43bcecea31d7500a6aed308831996f905bbce680"
+  "version": "0.12.21",
+  "notes": "- **Transición al salir** en el panel del clip, justo debajo de la de entrada, con tipo y duración (fundido, fundido a negro, disolver, cortinilla, deslizar, zoom, círculo). Se ve en la vista previa y se aplica en la exportación. - Sin duplicados: si el clip tiene otro después, la salida ES la entrada del siguiente (editar una cambia la otra, es el mismo cruce). Si es el último clip, la salida cruza con negro y el audio se desvanece. Si además pones el fundido de salida con el tirador, lo",
+  "date": "2026-12-04T14:26:42.330Z",
+  "bytes": 138266,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.21/XtremeVideoEdition-update-0.12.21.zip",
+  "sha256": "1fa03e84a02646b234a0817c56ebcef3bbfc643798470d1b806958d45d0b5e40"
 }
