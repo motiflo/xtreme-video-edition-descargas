@@ -1,8 +1,8 @@
 {
-  "version": "0.11.6",
-  "notes": "Los prompts personalizados muestran la fecha y hora de la última vez que se guardaron.",
-  "date": "2026-12-04T09:24:56.216Z",
-  "bytes": 103406,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.11.6/XtremeVideoEdition-update-0.11.6.zip",
-  "sha256": "3c8916e332b1a9f1d22538c23498ac6de478188e9f66aa7aa01ffe9c8b584316"
+  "version": "0.11.7",
+  "notes": "Arreglo: las pestañas de Configuración ya no se solapan",
+  "date": "2026-12-04T09:35:01.827Z",
+  "bytes": 103449,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.11.7/XtremeVideoEdition-update-0.11.7.zip",
+  "sha256": "f48f9df3144f22a540417d76ef8d880fefdeaadff96abee183fe7bb716c94d73"
 }
