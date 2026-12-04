@@ -1,8 +1,8 @@
 {
-  "version": "0.12.8",
-  "notes": "- **Sin tirones con la vista previa en otra ventana**: mientras la ventana de vista previa está abierta, la vista previa principal deja de pintar el vídeo (muestra \"Vista previa abierta en otra ventana\") y se retoma sola al cerrarla. El envío de fotogramas a la ventana ya no bloquea la app: es asíncrono, en binario (sin base64) y se salta fotogramas en vez de acumularlos. Los vídeos siguen de",
-  "date": "2026-12-04T11:38:59.020Z",
-  "bytes": 122370,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.8/XtremeVideoEdition-update-0.12.8.zip",
-  "sha256": "3dd8ae93067392f335c7a788d40396575b1bcce3579ad1336ff7806b68b7fb18"
+  "version": "0.12.9",
+  "notes": "- **Selector de fps y resolución en la ventana de vista previa grande**: abajo a la derecha hay \"fps\" (10, 15, 24, 30, 60) y \"resolución\" (640, 960, 1280, 1920 px de ancho). Más fps = movimiento más fluido; menos fps o menos resolución = menos carga si va a tirones. Se recuerda entre sesiones (por defecto 15 fps y 1280 px). ",
+  "date": "2026-12-04T11:45:46.928Z",
+  "bytes": 122762,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.9/XtremeVideoEdition-update-0.12.9.zip",
+  "sha256": "bf937deb886dd5ba8b795dc6e460b16b843cda873d31279f1dafb63ecdd2ba38"
 }
