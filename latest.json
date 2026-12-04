@@ -1,8 +1,8 @@
 {
-  "version": "0.12.2",
-  "notes": "Montaje automático: solo analizados, proponer tras lote e instrucciones con IA; Encuadre en paralelo y preajuste por fotograma",
-  "date": "2026-12-04T11:07:36.984Z",
-  "bytes": 114367,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.2/XtremeVideoEdition-update-0.12.2.zip",
-  "sha256": "b09188a5bea6909c7dd9a0a167fd83f2346f6296e88ba2f4e51a383a2d1010d0"
+  "version": "0.12.3",
+  "notes": "- **Fundidos con tirador (tipo VEGAS)**: en la esquina superior izquierda y derecha de cada clip de vídeo hay un cuadradito blanco. Arrástralo en horizontal: es la duración del fundido de entrada (izquierda) o de salida (derecha). Se dibuja la curva blanca sobre el clip, con la duración en segundos (ej. \"3,59\") en el clip y junto al cursor mientras arrastras. Doble clic en el tirador = quitar. El fundido de vídeo baja la opacidad hasta 0 (convive con la línea de opacidad) y se aplica en la vista previa y en la exportación MP4. - **Lo mismo en el audio**: el clip de audio de V1 (A1) y lo",
+  "date": "2026-12-04T11:17:48.536Z",
+  "bytes": 116941,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.3/XtremeVideoEdition-update-0.12.3.zip",
+  "sha256": "4c7415c94eaaefc141d1e406509908521d33a1eb3142c473d84e95385710860b"
 }
