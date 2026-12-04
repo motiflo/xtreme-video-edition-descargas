@@ -1,8 +1,8 @@
 {
-  "version": "0.11.7",
-  "notes": "Arreglo: las pestañas de Configuración ya no se solapan",
-  "date": "2026-12-04T09:35:01.827Z",
-  "bytes": 103449,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.11.7/XtremeVideoEdition-update-0.11.7.zip",
-  "sha256": "f48f9df3144f22a540417d76ef8d880fefdeaadff96abee183fe7bb716c94d73"
+  "version": "0.11.8",
+  "notes": "Nuevos prompts por defecto de análisis de material y de estilo",
+  "date": "2026-12-04T10:13:54.989Z",
+  "bytes": 106356,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.11.8/XtremeVideoEdition-update-0.11.8.zip",
+  "sha256": "63e2b7aa1ef2d8bda33d62e997c17ed6a40842b2699119ddbc2dea4ac8417552"
 }
