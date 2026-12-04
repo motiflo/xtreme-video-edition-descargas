@@ -1,8 +1,8 @@
 {
-  "version": "0.12.24",
-  "notes": "- **Exportación con mucha menos memoria y más rápida**: antes un mismo archivo con varios clips se abría UNA vez y se decodificaba entero, guardando fotogramas en memoria para cada clip a la espera de su turno (con clips desordenados la RAM se disparaba). Ahora cada clip abre su propio tramo con salto rápido y solo decodifica lo suyo. En mi prueba (8 clips desordenados, 1080x1920 a 60 fps): pico de memoria de 1785 MB a 507 MB y de 1,19x a 1,66x de velocidad. - **Ahorrar memoria** en la vent",
-  "date": "2026-12-04T15:03:16.391Z",
-  "bytes": 145394,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.24/XtremeVideoEdition-update-0.12.24.zip",
-  "sha256": "966a885c7f20b14dd24ad9d16a36482c70b2628235178ca2760b7e478b9bcf6f"
+  "version": "0.12.25",
+  "notes": "- **Diagnóstico en la ventana de exportar**: indica la fase actual (abriendo archivos y decodificando el primer fotograma / renderizando) y a los cuántos segundos salió el primer fotograma. Lista los archivos de origen con códec, resolución, fps, bits, Mbps, tamaño y unidad, y marca los pesados (HEVC/AV1/ProRes, más de 1080p, 10 bits, 50 fps o más, más de 60 Mbps, en red). - Aviso cuando la memoria del sistema pasa del 88 %: Windows empieza a comprimir y a usar el disco como memoria, y ",
+  "date": "2026-12-04T15:17:11.148Z",
+  "bytes": 147719,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.25/XtremeVideoEdition-update-0.12.25.zip",
+  "sha256": "5d454b9cec2d88c62cb2421a695f7f017771f83c68edcc13a0caf22b42273f9c"
 }
