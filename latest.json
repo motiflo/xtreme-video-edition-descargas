@@ -1,8 +1,8 @@
 {
-  "version": "0.12.33",
-  "notes": "- **Marcadores**: tecla M pone un marcador en el cursor (flag naranja en la regla; clic = ir a él, doble clic = ponerle nombre). Teclas , y . saltan al marcador anterior y siguiente. Menú Editar > Marcadores… lista todos (nombre, ir, quitar). Se guardan en el proyecto y en el autosave, entran en deshacer/rehacer, y el imán los usa como puntos de alineación. - **Borrar y cerrar el hueco (ripple delete)**: Mayús+Supr (o Editar > Borrar y cerrar el hueco) borra el clip o la selección y muev",
-  "date": "2026-12-04T16:47:54.941Z",
-  "bytes": 174485,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.33/XtremeVideoEdition-update-0.12.33.zip",
-  "sha256": "3288e899172fddce5e0804fe3147482b3476731052c6f616133dba00d9e7b6bc"
+  "version": "0.12.34",
+  "notes": "- **Arrastrar el título en la vista previa**: con el cursor sobre el título, arrastra el texto con el ratón y se coloca donde lo sueltes (se imanta al centro; Ctrl+Z deshace). La posición se exporta tal cual. En «Títulos y textos…» la posición pasa a «Personalizada». - **Títulos en la ventana de vista previa aparte**: ahora se dibujan también ahí (aproximado, como en la principal). - **Marcadores como capítulos del MP4**: en Exportar aparece la casilla «Marcadores como capítulo",
+  "date": "2026-12-04T17:29:31.291Z",
+  "bytes": 176494,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.34/XtremeVideoEdition-update-0.12.34.zip",
+  "sha256": "0eca8f9a3c7392f4429a85ee2ee1fbed13e26fee0110ef41f751c29158126fe9"
 }
