@@ -1,8 +1,8 @@
 {
-  "version": "0.12.22",
-  "notes": "- **Exportación mucho más rápida con fundidos y opacidad animada**: la causa de la exportación a 0,04x era el filtro geq, que calcula cada píxel con una fórmula (en 1080x1920 a 60 fps era ~45 veces más lento). Ahora los fundidos (con sus curvas) y la línea de opacidad usan el filtro eq, que trabaja por fotograma: en mi prueba, de 68 s a 1,5 s para 3 s de vídeo. El resultado es el mismo (comprobado fotograma a fotograma con las 4 curvas). - **Ventana de exportación**: Tamaño actual rea",
-  "date": "2026-12-04T14:48:13.031Z",
-  "bytes": 139472,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.22/XtremeVideoEdition-update-0.12.22.zip",
-  "sha256": "580c9ec48aae5a7b3a03c83d6343bc5d5fb9483bf716aa2995b6df49e955c9a1"
+  "version": "0.12.23",
+  "notes": "- **Grabador de audio del sistema**: botón \"🔴 Grabar audio del sistema\" en el panel de medios. Graba lo que suena en el PC (loopback de Windows, sin instalar nada, sin claves) a WAV o MP3, con medidor de nivel y botones Grabar y Parar. Al parar convierte con FFmpeg, guarda el fichero en datos/grabaciones y lo pone como clip de audio en la pista A2 en la posición del cursor. - La ventana avisa de que se graba TODO el audio del PC (silenciar o cerrar otras apps), avisa si no se oye nada mient",
+  "date": "2026-12-04T14:53:52.632Z",
+  "bytes": 142008,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.23/XtremeVideoEdition-update-0.12.23.zip",
+  "sha256": "5f2c9d1d87ef7769f5dabb1248da96106ac367dd95f6b4a3dd14e32553103b58"
 }
