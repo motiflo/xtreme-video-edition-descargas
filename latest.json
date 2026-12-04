@@ -1,8 +1,8 @@
 {
-  "version": "0.11.2",
-  "notes": "Proveedores IA explicados: cada proveedor indica para qué lo usa la app en la cabecera y cada modelo de la lista lleva una descripción breve de su uso (Whisper, vídeo+texto, texto de respaldo, razonamiento...). Incluye la revisión de prompts con IA y el arreglo del feed de actualizaciones.",
-  "date": "2026-12-04T07:58:36.025Z",
-  "bytes": 97550,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.11.2/XtremeVideoEdition-update-0.11.2.zip",
-  "sha256": "27d4ecfd579c2401b72bf0d92ae321802a9e5cf10ef5d038bc60944411ee2008"
+  "version": "0.11.3",
+  "notes": "Limpieza de modelos Gemini (botón \"Eliminar no disponibles (permanentes)\", purga automática) y reencuadre inteligente bidireccional 16:9 <-> 9:16 con un prompt editable por dirección.",
+  "date": "2026-12-04T08:10:29.026Z",
+  "bytes": 98875,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.11.3/XtremeVideoEdition-update-0.11.3.zip",
+  "sha256": "4107baece636354cd4edf0b5f78772c9911eb51aabc393072a5ca3021b81b3b1"
 }
