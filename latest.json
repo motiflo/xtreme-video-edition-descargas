@@ -1,8 +1,8 @@
 {
-  "version": "0.12.12",
-  "notes": "- **Barra superior compacta**: botones más pequeños y con textos más cortos (Cruce, Separar, Ajustes, Exportar); por debajo de 1400 px de ancho se quedan solo los iconos (con su texto al pasar el ratón) y el nombre de la app se oculta, para que quepan todos sin cortarse. Si aun así no cabe, la barra pasa a una segunda fila en vez de cortar botones. - **Ventana de exportación**: al exportar aparece una ventana con la barra de progreso, % , tiempo transcurrido, restante y total estimado, pos",
-  "date": "2026-12-04T12:09:12.330Z",
-  "bytes": 126812,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.12/XtremeVideoEdition-update-0.12.12.zip",
-  "sha256": "c36c2186696feff2ae6f8fb999d0fa9d096523f7f94dbae0b2f89dbe559a9236"
+  "version": "0.12.13",
+  "notes": "- **Corrección del cambio de formato (16:9 ↔ 9:16)**: al reencuadrar con la IA, los clips cuyo sujeto ocupaba mucho ancho (o alto) quedaban con \"Ajustar\" (barras) y se veían pequeños en horizontal dentro del marco vertical. Ahora TODOS los clips rellenan el nuevo formato, centrados en el sujeto principal que detecta la IA (ajustable por clip con \"Ajustar\"). Los ajustes por defecto de Configuración siguen respetándose si no hay datos de la IA. ",
+  "date": "2026-12-04T12:13:09.628Z",
+  "bytes": 126876,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.13/XtremeVideoEdition-update-0.12.13.zip",
+  "sha256": "6d383570e2328659ffb197bfaad8b210d77c4d204f84fb97fa284d33683858a6"
 }
