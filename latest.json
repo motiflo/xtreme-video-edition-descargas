@@ -1,8 +1,8 @@
 {
-  "version": "0.12.30",
-  "notes": "- **Estabilización de vídeo** (vidstab, que va incluido en el FFmpeg de Windows): selector Estabilizar en el panel del clip (Desactivada, Suave, Normal, Fuerte) y en el menú Clip. Al exportar, la app analiza el movimiento de cada clip marcado y lo estabiliza. En mi prueba con un vídeo tembloroso, la diferencia entre fotogramas baja de 23,8 a 2,7. - Estabilizar recorta y amplía un poco los bordes y alarga la exportación (más con vídeos 4K). No se ve en la vista previa, solo en el vídeo e",
-  "date": "2026-12-04T16:29:58.841Z",
-  "bytes": 164421,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.30/XtremeVideoEdition-update-0.12.30.zip",
-  "sha256": "ceffa504af202ad2ce552ee264190f2f42a0b9b98504c912b748a959a1ab96e0"
+  "version": "0.12.31",
+  "notes": "- **Títulos y textos animados** para Reels/TikTok: menú Vídeo > Títulos y textos… (o Añadir título en el cursor). Cada título tiene texto (varias líneas), inicio, duración, estilo, animación, posición y tamaño, y aparece como una pieza en la pista T1 de la línea de tiempo (clic para editarlo). - 6 estilos: Clásico (blanco con contorno), Caja negra, Amarillo grande (TikTok), Neón, Minimalista y Cita. 5 animaciones: fundido, deslizar desde abajo, pop con rebote, máquina de escrib",
+  "date": "2026-12-04T16:38:10.164Z",
+  "bytes": 170343,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.31/XtremeVideoEdition-update-0.12.31.zip",
+  "sha256": "401820a7ee0f87cb1fc2bfbd8819382c0e24c6327069d02a19e6b090b11d0fcc"
 }
