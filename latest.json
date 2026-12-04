@@ -1,8 +1,8 @@
 {
-  "version": "0.12.4",
-  "notes": "- **Recuperar órdenes del último montaje**: tras cada Montaje automático se guarda lo que se pidió (vídeos marcados, estilo, instrucción, \"sustituir la línea de tiempo\" y el prompt enviado). En la ventana del Montaje automático, el botón **↩ Recuperar órdenes del último montaje** lo rellena todo para editarlo y relanzarlo. Se guarda en datos/ultimo-montaje.json y también dentro del proyecto. - **Ver y editar el prompt que se envía al modelo**: desplegable con el mensaje de sistema",
-  "date": "2026-12-04T11:22:19.514Z",
-  "bytes": 118151,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.4/XtremeVideoEdition-update-0.12.4.zip",
-  "sha256": "1551e9b395bd8f25289b0b918925aeedac7c0e77bfcc085900b302a956671608"
+  "version": "0.12.5",
+  "notes": "- **Botón ▶ Reproducir/Pausar en Encuadre y zoom**: reproduce el clip con el encuadre animado (el cabezal avanza, el rectángulo y el Resultado se mueven con los fotogramas clave, respeta la velocidad del clip). - **✨ Proponer fotogramas clave con IA**: la IA propone paneos, zooms hacia la acción o seguimiento del sujeto (instrucción opcional editable, ej. \"sigue al jugador del 17\"). Con clave de Gemini mira el tramo del clip (copia ligera 360p sin audio, solo ese tramo); sin Gemini usa el análisis guardado del vídeo con un modelo de texto gratis (Groq/OpenRouter), sin ver imágenes. ",
+  "date": "2026-12-04T11:27:16.608Z",
+  "bytes": 121441,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.5/XtremeVideoEdition-update-0.12.5.zip",
+  "sha256": "61276eedc29aed080665c0e9c054414f146a010c6e1a145dd17615607c0e631c"
 }
