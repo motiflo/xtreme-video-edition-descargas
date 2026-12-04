@@ -1,8 +1,8 @@
 {
-  "version": "0.12.44",
-  "notes": "v0.12.44 — copiar y duplicar pistas de audio.  - El menú del botón derecho sobre un clip de audio ya tiene Copiar (Ctrl+C), Pegar en el cursor (Ctrl+V) y Duplicar, igual que los clips de vídeo. - Al pegar, los clips pegados (vídeo, audio o capas) quedan seleccionados, y el audio pegado queda independiente del clip de vídeo del que viniera. - Corregido el fallo del Montaje automático tras pegar (v0.12.43). ",
-  "date": "2026-12-04T23:10:20.447Z",
-  "bytes": 195759,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.44/XtremeVideoEdition-update-0.12.44.zip",
-  "sha256": "45be633c9324171711ee740d2b24417db9e59d7c9e55077a66f3b5db76d862ce"
+  "version": "0.12.45",
+  "notes": "v0.12.45 — el audio se mezcla como el vídeo.  - Si dos clips de audio de la misma pista se solapan, se funden solos (fundido cruzado de la duración del solape), igual que las transiciones de vídeo en V1. Se ve rayado en la línea de tiempo, suena en la vista previa y sale en la exportación. - Hueco entre audios de la misma pista: silencio. Pistas distintas: se mezclan como antes. - Copiar/pegar/duplicar audio (v0.12.44) y arreglo del Montaje automático (v0.12.43). ",
+  "date": "2026-12-04T23:15:27.978Z",
+  "bytes": 196891,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.45/XtremeVideoEdition-update-0.12.45.zip",
+  "sha256": "33b9e99ebac86ea145e8818453165ec818548a662a15cb23bec9b80229f87052"
 }
