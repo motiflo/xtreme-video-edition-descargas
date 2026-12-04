@@ -1,7 +1,7 @@
 {
-  "version": "0.9.7",
-  "notes": "Spinner animado de la IA en la barra de estado; botón ▶ en cada Mejor momento que abre el tramo en una ventana aparte con controles (play/pausa, parar, ±1 s y barra con scrub); la ventana ⧉ Ampliar tiene ahora los mismos controles que manejan el proyecto.",
+  "version": "0.10.0",
+  "notes": "Biblioteca de estilos de referencia (varios, con nombre, YouTube o archivo, guardados en datos) y asistente de Montaje automático: elige vídeos y estilo, la IA analiza y deja el proyecto montado en la línea de tiempo listo para retocar.",
   "date": "2026-12-04",
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.9.7/XtremeVideoEdition-update-0.9.7.zip",
-  "sha256": "e7faf5c152f23f26a0463f3e4db1f04e10f5f8406f10537a8f46915dc7caf968"
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.10.0/XtremeVideoEdition-update-0.10.0.zip",
+  "sha256": "8cd876a640f07e75af40345d82fff614e87225e4d0c04a75b1714d1aebd3fef5"
 }
