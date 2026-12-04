@@ -1,8 +1,8 @@
 {
-  "version": "0.12.37",
-  "notes": "- **Botón Preview** en cada efecto (activo con un clip seleccionado): abre una ventana grande con Antes y Después de TU clip en movimiento (tramo en bucle), la descripción y el coste, y un botón «Aplicar al clip». - **3 efectos más (16 en total)**: congelar fotograma (la imagen se para unos segundos sin cambiar la duración), marcha atrás (imagen y sonido, clips de hasta 10 s) y cámara lenta suave por interpolación (clips de hasta 8 s, úsala con velocidad menor que 1×). - Los efectos",
-  "date": "2026-12-04T18:38:31.322Z",
-  "bytes": 190076,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.37/XtremeVideoEdition-update-0.12.37.zip",
-  "sha256": "c908c7fea8d4d6bbcde73613cbad12ba2e3421a108cbb7560e993434293662be"
+  "version": "0.12.38",
+  "notes": "- **Preview con muestra real**: la ventana Preview ya no es una aproximación. FFmpeg procesa un tramo de tu clip (con su velocidad y formato) con los mismos filtros que la exportación y lo enseña Antes y Después en bucle. - **Variantes en la Preview**: selector de tipo (cada look de color, glitch fijo o a golpes, zoom acercar/alejar, espejo, zona…) e intensidad (Suave, Media, Fuerte). Antes/Después cambia al elegir y «Aplicar al clip con esta variante» aplica justo esa. - **Efectos que ",
+  "date": "2026-12-04T19:06:37.078Z",
+  "bytes": 192176,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.38/XtremeVideoEdition-update-0.12.38.zip",
+  "sha256": "83a1cde93f99bc631cdc1646193bb3cc6bb035577064b6d28fce2a3688b53fb6"
 }
