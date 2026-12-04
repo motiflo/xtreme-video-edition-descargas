@@ -1,8 +1,8 @@
 {
-  "version": "0.12.38",
-  "notes": "- **Preview con muestra real**: la ventana Preview ya no es una aproximación. FFmpeg procesa un tramo de tu clip (con su velocidad y formato) con los mismos filtros que la exportación y lo enseña Antes y Después en bucle. - **Variantes en la Preview**: selector de tipo (cada look de color, glitch fijo o a golpes, zoom acercar/alejar, espejo, zona…) e intensidad (Suave, Media, Fuerte). Antes/Después cambia al elegir y «Aplicar al clip con esta variante» aplica justo esa. - **Efectos que ",
-  "date": "2026-12-04T19:06:37.078Z",
-  "bytes": 192176,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.38/XtremeVideoEdition-update-0.12.38.zip",
-  "sha256": "83a1cde93f99bc631cdc1646193bb3cc6bb035577064b6d28fce2a3688b53fb6"
+  "version": "0.12.39",
+  "notes": "- **La Preview se adapta al formato**: Antes y Después se muestran en el formato de salida (9:16 vertical, 16:9 horizontal) con el mismo encuadre que tiene el clip (barras, rellenar o fondo desenfocado). El recuadro ya no es siempre apaisado. - **Look de color y Negativo ya no tiñen las barras negras**: en el formato vertical con clip horizontal, el color se aplica solo a la imagen y las barras siguen negras, también en la exportación. ",
+  "date": "2026-12-04T22:16:02.333Z",
+  "bytes": 192851,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.39/XtremeVideoEdition-update-0.12.39.zip",
+  "sha256": "14dad6249a04ab34298bdc6aaf4de3dfb9c7ef4ff468c6ae6f2b4e4ca3523601"
 }
