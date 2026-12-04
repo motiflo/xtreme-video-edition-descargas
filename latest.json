@@ -1,8 +1,8 @@
 {
-  "version": "0.12.32",
-  "notes": "- **Formatos de salida de un clic**: el diálogo Exportar tiene un selector «Formato de salida»: 9:16 (1080x1920, Reels, TikTok, Shorts), 1:1 (1080x1080, cuadrado) y 16:9 (1920x1080, YouTube), o «Igual que el proyecto» (por defecto). El tamaño sigue la calidad elegida (720p, 1080p, 4K = lado corto) y se muestra la salida exacta. - Nuevas entradas en el menú Exportar: Exportar en 9:16, en 1:1 y en 16:9, que abren el diálogo con ese formato elegido. - Si el formato es distinto del proyecto,",
-  "date": "2026-12-04T16:44:14.200Z",
-  "bytes": 171458,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.32/XtremeVideoEdition-update-0.12.32.zip",
-  "sha256": "9179d325d34bd538bc5cfc74394c99e5f71482afab76165c982afcb24fcc9ed4"
+  "version": "0.12.33",
+  "notes": "- **Marcadores**: tecla M pone un marcador en el cursor (flag naranja en la regla; clic = ir a él, doble clic = ponerle nombre). Teclas , y . saltan al marcador anterior y siguiente. Menú Editar > Marcadores… lista todos (nombre, ir, quitar). Se guardan en el proyecto y en el autosave, entran en deshacer/rehacer, y el imán los usa como puntos de alineación. - **Borrar y cerrar el hueco (ripple delete)**: Mayús+Supr (o Editar > Borrar y cerrar el hueco) borra el clip o la selección y muev",
+  "date": "2026-12-04T16:47:54.941Z",
+  "bytes": 174485,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.33/XtremeVideoEdition-update-0.12.33.zip",
+  "sha256": "3288e899172fddce5e0804fe3147482b3476731052c6f616133dba00d9e7b6bc"
 }
