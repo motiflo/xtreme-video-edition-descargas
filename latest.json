@@ -1,8 +1,8 @@
 {
-  "version": "0.11.8",
-  "notes": "Nuevos prompts por defecto de análisis de material y de estilo",
-  "date": "2026-12-04T10:13:54.989Z",
-  "bytes": 106356,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.11.8/XtremeVideoEdition-update-0.11.8.zip",
-  "sha256": "63e2b7aa1ef2d8bda33d62e997c17ed6a40842b2699119ddbc2dea4ac8417552"
+  "version": "0.12.0",
+  "notes": "Encuadre y zoom por clip con fotogramas clave",
+  "date": "2026-12-04T10:32:26.857Z",
+  "bytes": 113083,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.0/XtremeVideoEdition-update-0.12.0.zip",
+  "sha256": "ac3f9282f55814af1201c48949c43c9300fa9fe9c31a0463f70f271b2772e019"
 }
