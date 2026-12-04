@@ -1,8 +1,8 @@
 {
-  "version": "0.12.25",
-  "notes": "- **Diagnóstico en la ventana de exportar**: indica la fase actual (abriendo archivos y decodificando el primer fotograma / renderizando) y a los cuántos segundos salió el primer fotograma. Lista los archivos de origen con códec, resolución, fps, bits, Mbps, tamaño y unidad, y marca los pesados (HEVC/AV1/ProRes, más de 1080p, 10 bits, 50 fps o más, más de 60 Mbps, en red). - Aviso cuando la memoria del sistema pasa del 88 %: Windows empieza a comprimir y a usar el disco como memoria, y ",
-  "date": "2026-12-04T15:17:11.148Z",
-  "bytes": 147719,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.25/XtremeVideoEdition-update-0.12.25.zip",
-  "sha256": "5d454b9cec2d88c62cb2421a695f7f017771f83c68edcc13a0caf22b42273f9c"
+  "version": "0.12.26",
+  "notes": "- **Exportar por tramos (menos RAM)**: nueva casilla en la ventana de exportar (marcada sola si el PC tiene 10 GB o menos). Cada clip de V1 se renderiza aparte, con FFmpeg abriendo un solo origen, y al final se unen sin recodificar el vídeo. En mi prueba (7 clips 1080p a 50 fps, salida 1080x1920 a 60 fps), la memoria máxima por proceso baja de 548 MB a 177 MB (con Ahorrar memoria) y no tarda más. Solo se usa si es seguro (cortes limpios, sin capas V2-V4, sin subtítulos incrustados, sin audio",
+  "date": "2026-12-04T15:30:14.107Z",
+  "bytes": 150470,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.26/XtremeVideoEdition-update-0.12.26.zip",
+  "sha256": "bd791483cc18858f304ce8fee60ea784a7f573332a9864c5f170b30e8ac3098e"
 }
