@@ -1,8 +1,8 @@
 {
-  "version": "0.12.15",
-  "notes": "- **🎵 Prompt de música y efectos**: nuevo botón en el panel del asistente IA (junto a Analizar). A partir del análisis, la transcripción y las notas de los vídeos del montaje, el modelo de texto gratis (Gemini, Groq u OpenRouter) escribe un prompt de música (en inglés y en castellano, con BPM y duración) y hasta 8 prompts de efectos de sonido con su momento, más un consejo de mezcla. Cada prompt tiene su botón Copiar, y hay \"Copiar todo\". - **Aviso claro en la app**: la ventana expl",
-  "date": "2026-12-04T13:02:46.896Z",
-  "bytes": 131009,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.15/XtremeVideoEdition-update-0.12.15.zip",
-  "sha256": "b7c77dc58bcaeb622bea7b29c48de86ec388a3841d3b70c4dab28085646d5c83"
+  "version": "0.12.16",
+  "notes": "- **Prompt de música y efectos mejorado**: ahora el modelo recibe la línea de tiempo REAL del montaje (duración total, cada tramo con su inicio, fin y duración, velocidad, transiciones y ritmo de cortes) y los momentos clave del análisis (mejores momentos, escenas, tramos flojos y frases con gol o exclamación) ya situados en el tiempo del montaje. - **La duración de la música coincide con el montaje**: se fuerza a la duración total real y el prompt empieza indicándola (inglés y castel",
+  "date": "2026-12-04T13:12:10.933Z",
+  "bytes": 133545,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.16/XtremeVideoEdition-update-0.12.16.zip",
+  "sha256": "bbb285a8c2a263bb2d2129fccc1c9a807399b9f3982ee71a09c2179723084d97"
 }
