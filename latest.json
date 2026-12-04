@@ -1,8 +1,8 @@
 {
-  "version": "0.12.36",
-  "notes": "- **Ejemplos con tu clip**: con un clip seleccionado, las miniaturas Antes/Después de cada efecto usan un fotograma de ese clip (sin clip, el dibujo de ejemplo). Se ve «Antes (tu clip)». - **5 efectos nuevos** (13 en total): reducir ruido, glitch RGB (fijo o a golpes), estela de movimiento, negativo y quitar fondo verde/azul. - **Efectos en capas (V2-V4)**: quitar fondo verde/azul, reducir ruido, negativo, nitidez, desenfoque, looks de color y grano se arrastran también sobre una capa. En ca",
-  "date": "2026-12-04T17:59:11.069Z",
-  "bytes": 187826,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.36/XtremeVideoEdition-update-0.12.36.zip",
-  "sha256": "d49d6b08795f452f63978644ef91114ba13237dc87bf2cdde7794c3d092b4b10"
+  "version": "0.12.37",
+  "notes": "- **Botón Preview** en cada efecto (activo con un clip seleccionado): abre una ventana grande con Antes y Después de TU clip en movimiento (tramo en bucle), la descripción y el coste, y un botón «Aplicar al clip». - **3 efectos más (16 en total)**: congelar fotograma (la imagen se para unos segundos sin cambiar la duración), marcha atrás (imagen y sonido, clips de hasta 10 s) y cámara lenta suave por interpolación (clips de hasta 8 s, úsala con velocidad menor que 1×). - Los efectos",
+  "date": "2026-12-04T18:38:31.322Z",
+  "bytes": 190076,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.37/XtremeVideoEdition-update-0.12.37.zip",
+  "sha256": "c908c7fea8d4d6bbcde73613cbad12ba2e3421a108cbb7560e993434293662be"
 }
