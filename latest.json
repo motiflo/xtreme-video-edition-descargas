@@ -1,8 +1,8 @@
 {
-  "version": "0.12.27",
-  "notes": "- **Proxies de vista previa**: para vídeos pesados (más de 1080p, HEVC/AV1/ProRes, 10 bits o más de 40 Mbps) la app crea en segundo plano, de uno en uno y con prioridad baja, una copia ligera 540p con GOP corto. La vista previa y la edición usan el proxy; la exportación siempre usa el original. Modo Automático, Siempre o Nunca y botón Borrar proxies en 🛟 Rendimiento y copias. - **Copias automáticas del proyecto**: las últimas 20 versiones (cada 2 minutos si hay cambios, y siempre ant",
-  "date": "2026-12-04T16:13:40.596Z",
-  "bytes": 156016,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.27/XtremeVideoEdition-update-0.12.27.zip",
-  "sha256": "7407f996a1c91a67e37e53f4c7651876651ebf75d94462f1c141074f8e4a281e"
+  "version": "0.12.28",
+  "notes": "- **Barra de menú de texto** arriba: Archivo, Editar, Clip, Audio, Vídeo, Exportar, Herramientas y Ayuda, con los atajos visibles y casillas (Imán, Mostrar subtítulos). Cada entrada usa la misma acción que su botón, y los botones siguen donde estaban. Alt + inicial abre cada menú (Alt+A Archivo, Alt+E Editar...). - En Ayuda: Atajos de teclado y Acerca de. Las funciones nuevas se irán añadiendo a sus menús en cada versión. ",
+  "date": "2026-12-04T16:17:49.517Z",
+  "bytes": 159401,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.28/XtremeVideoEdition-update-0.12.28.zip",
+  "sha256": "394239f7cbfe9f298d510559edcfb35d2c612afe71b2592e75e5632c15ad68a2"
 }
