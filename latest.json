@@ -1,7 +1,7 @@
 {
-  "version": "0.9.6",
-  "notes": "Previsualiza los \"Mejores momentos\" de la IA en el visor con un clic antes de añadirlos (la línea de tiempo no se toca); el botón ＋ añade el corte",
+  "version": "0.9.7",
+  "notes": "Spinner animado de la IA en la barra de estado; botón ▶ en cada Mejor momento que abre el tramo en una ventana aparte con controles (play/pausa, parar, ±1 s y barra con scrub); la ventana ⧉ Ampliar tiene ahora los mismos controles que manejan el proyecto.",
   "date": "2026-12-04",
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.9.6/XtremeVideoEdition-update-0.9.6.zip",
-  "sha256": "d85f6d7708f25a999eec6692e5a8c7ab0629560bf9b24fecdafdec63046c80f1"
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.9.7/XtremeVideoEdition-update-0.9.7.zip",
+  "sha256": "e7faf5c152f23f26a0463f3e4db1f04e10f5f8406f10537a8f46915dc7caf968"
 }
