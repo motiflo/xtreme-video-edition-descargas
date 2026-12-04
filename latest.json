@@ -1,8 +1,8 @@
 {
-  "version": "0.12.19",
-  "notes": "- **Curvas de fundido como en VEGAS**: los fundidos de entrada y salida (vídeo y audio, clips V1, audio y capas con tiradores) ya no son rectas: por defecto tienen curva suave en S y se dibujan así en la línea de tiempo. La curva se aplica de verdad en la previsualización y en la exportación (la misma fórmula en ambos). - Clic derecho sobre el tirador del fundido para elegir el tipo de curva: Suave (S), Lineal (recta), Rápida o Lenta. Se guarda en el proyecto. - En los cruces entre clips ",
-  "date": "2026-12-04T14:03:40.743Z",
-  "bytes": 135741,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.19/XtremeVideoEdition-update-0.12.19.zip",
-  "sha256": "1c3b6517889b3b14bba8f2dae7cfbffd7475f94ac4513d959a446f913ca09500"
+  "version": "0.12.20",
+  "notes": "- **Reordenar pistas arrastrando la cabecera**: arrastra la etiqueta de una pista (V2, V3, V4, A2, A3, A4) y suéltala sobre otra del mismo tipo. Sus clips, capas, M/S y nota se mueven con ella. En vídeo, la pista de más arriba (número mayor) se superpone a las de abajo, así que el orden cambia la composición, también en la exportación. V1 y A1 son la pista principal y no se mueven. - **Notas por pista**: doble clic en la cabecera de cualquier pista para añadir o editar una nota corta (I",
+  "date": "2026-12-04T14:23:07.374Z",
+  "bytes": 137413,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.20/XtremeVideoEdition-update-0.12.20.zip",
+  "sha256": "5f2969b88f675531ad57cadb43bcecea31d7500a6aed308831996f905bbce680"
 }
