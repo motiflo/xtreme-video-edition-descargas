@@ -1,8 +1,8 @@
 {
-  "version": "0.11.0",
-  "notes": "Nueva ventana de Configuración con pestañas: Proveedores IA, Prompts editables con restauración (se guardan en datos/prompts.json y se usan de verdad) y Biblioteca de estilos integrada. Análisis de estilo detallado (v2). Diálogos modales con foco. Múltiples modelos con reintentos.",
-  "date": "2026-12-04T07:42:59.096Z",
-  "bytes": 92583,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.11.0/XtremeVideoEdition-update-0.11.0.zip",
-  "sha256": "b5d4421e40b7b270e196b6222f82b8214ef657922394559967019cd3f0276c2e"
+  "version": "0.11.1",
+  "notes": "Configuración > Prompts: \"Analizar con IA\" valida cada prompt (claridad, esquema JSON, compatibilidad con el parser, marcadores) y propone una versión mejorada con diff en color, aplicable con un clic; \"Analizar todos\"; selector de modelo revisor guardado que prioriza modelos de texto (Groq → OpenRouter → Gemini). Ventana de Configuración con pestañas.",
+  "date": "2026-12-04T07:52:50.509Z",
+  "bytes": 96474,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.11.1/XtremeVideoEdition-update-0.11.1.zip",
+  "sha256": "870e56f65fcadef2c3fdca250a0716273389b51e504ae3f5ff19d9acdf62eeb6"
 }
