@@ -1,8 +1,8 @@
 {
-  "version": "0.11.3",
-  "notes": "Limpieza de modelos Gemini (botón \"Eliminar no disponibles (permanentes)\", purga automática) y reencuadre inteligente bidireccional 16:9 <-> 9:16 con un prompt editable por dirección.",
-  "date": "2026-12-04T08:10:29.026Z",
-  "bytes": 98875,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.11.3/XtremeVideoEdition-update-0.11.3.zip",
-  "sha256": "4107baece636354cd4edf0b5f78772c9911eb51aabc393072a5ca3021b81b3b1"
+  "version": "0.11.4",
+  "notes": "Fondo difuminado al cambiar de formato (por clip y valor por defecto en Configuración > General), reprobar modelos en rojo por separado o en lote, prompt de análisis de estilo actualizado.",
+  "date": "2026-12-04T08:31:32.764Z",
+  "bytes": 101292,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.11.4/XtremeVideoEdition-update-0.11.4.zip",
+  "sha256": "9d091e889456d926f985ad8a2d41947fc423851155c824316ebef8a77db9babd"
 }
