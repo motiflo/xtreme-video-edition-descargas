@@ -1,7 +1,8 @@
 {
-  "version": "0.10.1",
-  "notes": "Modelos Gemini limpiados (sin generadores de imagen/música/vídeo ni voz; orden por cuota gratis; los muertos no se reprueban) y lista de vídeos del Montaje automático con miniatura, resumen y mejores momentos reproducibles.",
-  "date": "2026-12-04",
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.10.1/XtremeVideoEdition-update-0.10.1.zip",
-  "sha256": "423e0a13ea3063add31704e1920a2d9b9c456f2016e7672a1c95db0bfa07d137"
+  "version": "0.10.2",
+  "notes": "El aviso de actualización muestra la hora real de publicación en hora local (antes inventaba las 01:00) y el tamaño de la descarga en MB.",
+  "date": "2026-12-04T07:02:50.458Z",
+  "bytes": 81325,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.10.2/XtremeVideoEdition-update-0.10.2.zip",
+  "sha256": "55fffb52d9a8909be49230fc1113e12a2dbea0bed1d8bcaea75d95b68504a52c"
 }
