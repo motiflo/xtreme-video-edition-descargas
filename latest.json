@@ -1,8 +1,8 @@
 {
-  "version": "0.12.34",
-  "notes": "- **Arrastrar el título en la vista previa**: con el cursor sobre el título, arrastra el texto con el ratón y se coloca donde lo sueltes (se imanta al centro; Ctrl+Z deshace). La posición se exporta tal cual. En «Títulos y textos…» la posición pasa a «Personalizada». - **Títulos en la ventana de vista previa aparte**: ahora se dibujan también ahí (aproximado, como en la principal). - **Marcadores como capítulos del MP4**: en Exportar aparece la casilla «Marcadores como capítulo",
-  "date": "2026-12-04T17:29:31.291Z",
-  "bytes": 176494,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.34/XtremeVideoEdition-update-0.12.34.zip",
-  "sha256": "0eca8f9a3c7392f4429a85ee2ee1fbed13e26fee0110ef41f751c29158126fe9"
+  "version": "0.12.35",
+  "notes": "- **Biblioteca de efectos**: pestaña «Efectos» junto a «Medios» con 8 efectos, cada uno con su ejemplo Antes/Después animado. Arrástralos sobre un clip de V1 (o sobre la vista previa) o pulsa «Aplicar al clip seleccionado». - Efectos: viñeta, nitidez, desenfoque, looks de color (7), grano, zoom lento, espejo y pixelar/difuminar zona (rectángulo que se mueve y redimensiona sobre la vista previa). - En el inspector del clip: «Efectos del clip» con intensidad/parámetros de cada uno, �",
+  "date": "2026-12-04T17:49:00.830Z",
+  "bytes": 185624,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.35/XtremeVideoEdition-update-0.12.35.zip",
+  "sha256": "0b3b8a74559c44c0f1b21f7fd8d3d801dd550dde2ada9286cd6d9c4791092be6"
 }
