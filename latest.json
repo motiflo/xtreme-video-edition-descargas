@@ -1,8 +1,8 @@
 {
-  "version": "0.12.45",
-  "notes": "v0.12.45 — el audio se mezcla como el vídeo.  - Si dos clips de audio de la misma pista se solapan, se funden solos (fundido cruzado de la duración del solape), igual que las transiciones de vídeo en V1. Se ve rayado en la línea de tiempo, suena en la vista previa y sale en la exportación. - Hueco entre audios de la misma pista: silencio. Pistas distintas: se mezclan como antes. - Copiar/pegar/duplicar audio (v0.12.44) y arreglo del Montaje automático (v0.12.43). ",
-  "date": "2026-12-04T23:15:27.978Z",
-  "bytes": 196891,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.45/XtremeVideoEdition-update-0.12.45.zip",
-  "sha256": "33b9e99ebac86ea145e8818453165ec818548a662a15cb23bec9b80229f87052"
+  "version": "0.12.46",
+  "notes": "v0.12.46 — el fundido de audio luce y se edita como las transiciones de vídeo.  - El cruce entre dos audios de la misma pista se muestra con el mismo bloque amarillo con curvas y duración («2,00 s») que las transiciones de V1. - Arrastra su borde izquierdo para cambiar la duración del fundido: al alargar se descubre la cabeza del audio siguiente, igual que en vídeo. ",
+  "date": "2026-12-04T23:24:06.716Z",
+  "bytes": 197113,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.46/XtremeVideoEdition-update-0.12.46.zip",
+  "sha256": "922a9ba594f28cd491a91dce64dcd80125d7a3afd3465ed8cada3ce235b434e0"
 }
