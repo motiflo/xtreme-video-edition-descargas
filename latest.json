@@ -1,8 +1,8 @@
 {
-  "version": "0.12.42",
-  "notes": "v0.12.42 — El Montaje automático explica el estilo elegido  - Bajo el desplegable de estilo ves qué implica (resumen, ritmo, duración de plano, transiciones, color, subtítulos, música, apertura/cierre y su origen: enlace de YouTube o archivo) y qué se usará para generar (estilo + vídeos marcados con su análisis + tu instrucción), antes de pulsar «Proponer instrucciones». Al cambiar de estilo, el prompt de «Ver y editar el prompt» se regenera (si no lo editaste a mano).  **Cómo a",
-  "date": "2026-12-04T22:52:12.384Z",
-  "bytes": 195611,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.42/XtremeVideoEdition-update-0.12.42.zip",
-  "sha256": "6829837af8916f4d15779eba6d657b514795971df220a6802deb9a2066115bca"
+  "version": "0.12.43",
+  "notes": "v0.12.43 — corrección urgente: el Montaje automático fallaba después de pegar clips.  - Corregido «S.selMulti.includes is not a function»: pegar con Ctrl+V dejaba la selección múltiple en un formato interno incorrecto y el siguiente render (incluido el Montaje automático) fallaba. Ahora la selección múltiple es siempre una lista y se normaliza sola si viene de un estado viejo. - Nuevo test automático que cubre pegar, renderizar, aplicar un montaje y borrar con selección múltiple. ",
+  "date": "2026-12-04T23:00:59.068Z",
+  "bytes": 195660,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.43/XtremeVideoEdition-update-0.12.43.zip",
+  "sha256": "cb44b3d0f1106af265e13393e0f99f4931154d82b4c1585be21898e32b85f9b3"
 }
