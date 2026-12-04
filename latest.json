@@ -1,8 +1,8 @@
 {
-  "version": "0.12.0",
-  "notes": "Encuadre y zoom por clip con fotogramas clave",
-  "date": "2026-12-04T10:32:26.857Z",
-  "bytes": 113083,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.0/XtremeVideoEdition-update-0.12.0.zip",
-  "sha256": "ac3f9282f55814af1201c48949c43c9300fa9fe9c31a0463f70f271b2772e019"
+  "version": "0.12.1",
+  "notes": "Menú del clip agrupado y Encuadre y zoom",
+  "date": "2026-12-04T10:39:13.361Z",
+  "bytes": 113108,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.1/XtremeVideoEdition-update-0.12.1.zip",
+  "sha256": "2fd691e667ea3eda72509530cf44231c99850381b69e95acb61c83d63eea69a3"
 }
