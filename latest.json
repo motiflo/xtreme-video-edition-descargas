@@ -1,8 +1,8 @@
 {
-  "version": "0.11.1",
-  "notes": "Configuración > Prompts: \"Analizar con IA\" valida cada prompt (claridad, esquema JSON, compatibilidad con el parser, marcadores) y propone una versión mejorada con diff en color, aplicable con un clic; \"Analizar todos\"; selector de modelo revisor guardado que prioriza modelos de texto (Groq → OpenRouter → Gemini). Ventana de Configuración con pestañas.",
-  "date": "2026-12-04T07:52:50.509Z",
-  "bytes": 96474,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.11.1/XtremeVideoEdition-update-0.11.1.zip",
-  "sha256": "870e56f65fcadef2c3fdca250a0716273389b51e504ae3f5ff19d9acdf62eeb6"
+  "version": "0.11.2",
+  "notes": "Proveedores IA explicados: cada proveedor indica para qué lo usa la app en la cabecera y cada modelo de la lista lleva una descripción breve de su uso (Whisper, vídeo+texto, texto de respaldo, razonamiento...). Incluye la revisión de prompts con IA y el arreglo del feed de actualizaciones.",
+  "date": "2026-12-04T07:58:36.025Z",
+  "bytes": 97550,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.11.2/XtremeVideoEdition-update-0.11.2.zip",
+  "sha256": "27d4ecfd579c2401b72bf0d92ae321802a9e5cf10ef5d038bc60944411ee2008"
 }
