@@ -1,8 +1,8 @@
 {
-  "version": "0.12.10",
-  "notes": "- **Velocidad al estirar o acortar el clip (Ctrl + arrastrar el borde)**: como en VEGAS, arrastrar el borde de un clip recorta, y con **Ctrl** pulsado cambia la velocidad: estirar = cámara lenta, acortar = rápido, mostrando el porcentaje junto al cursor (\"Velocidad 67 % (cámara lenta)\"). El tramo de vídeo no cambia, solo su duración (velocidad de 10 % a 800 %, con imán a 100 %). El borde izquierdo mantiene fijo el final del clip. La velocidad personalizada aparece en el desplegable Velocid",
-  "date": "2026-12-04T11:49:28.159Z",
-  "bytes": 123957,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.10/XtremeVideoEdition-update-0.12.10.zip",
-  "sha256": "f767afbd4158829d470982816a3e60a88b23751321f020c38c476e2a193fa379"
+  "version": "0.12.11",
+  "notes": "- **Fundido cruzado en todos los clips**: nuevo botón \"⧉ Fundido cruzado\" en la barra superior, con la duración en segundos al lado (por defecto 1 s, se recuerda). Aplica el cruce con curvas entre todos los clips consecutivos de V1 (los que tienen un hueco intencionado entre ellos se respetan). Se puede deshacer con Ctrl+Z y cada cruce se sigue ajustando arrastrando su borde. - **La IA propone siempre este cruce**: en las propuestas de montaje, todos los clips menos el primero entran con fun",
+  "date": "2026-12-04T11:54:39.752Z",
+  "bytes": 124517,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.11/XtremeVideoEdition-update-0.12.11.zip",
+  "sha256": "5f9ccf81c1d55305851b220a5ea32a2e52b6850f45972a22e0b0f271c964e7e9"
 }
