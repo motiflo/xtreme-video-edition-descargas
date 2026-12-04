@@ -1,8 +1,8 @@
 {
-  "version": "0.11.4",
-  "notes": "Fondo difuminado al cambiar de formato (por clip y valor por defecto en Configuración > General), reprobar modelos en rojo por separado o en lote, prompt de análisis de estilo actualizado y botón Reanalizar en la biblioteca de estilos.",
-  "date": "2026-12-04T08:34:53.085Z",
-  "bytes": 101772,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.11.4/XtremeVideoEdition-update-0.11.4.zip",
-  "sha256": "9616f822b9ca8af44b22f0ac73d47307b1d3d20fe386de68c1f710c984c06b28"
+  "version": "0.11.5",
+  "notes": "Los análisis, transcripciones y reencuadres de IA se guardan por vídeo y se reutilizan al importar en cualquier proyecto nuevo.",
+  "date": "2026-12-04T09:11:40.151Z",
+  "bytes": 103147,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.11.5/XtremeVideoEdition-update-0.11.5.zip",
+  "sha256": "c180fd25be0e72d4fff4690628579e1bf1ada750186003b008ac1937405c3a4c"
 }
