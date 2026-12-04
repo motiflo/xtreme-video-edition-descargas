@@ -1,8 +1,8 @@
 {
-  "version": "0.10.5",
-  "notes": "Análisis de estilo detallado (v2): planos, cámara, transiciones con notas, color, audio, texto, estructura y plantilla reproducible; biblioteca por secciones; compatible con estilos guardados. Diálogos modales y foco tras análisis de estilo. Múltiples modelos por tarea con reintentos.",
-  "date": "2026-12-04T07:30:43.237Z",
-  "bytes": 86997,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.10.5/XtremeVideoEdition-update-0.10.5.zip",
-  "sha256": "27ae53fb1a702381fe40a2854e8bc59932f9276fc08acde2ad2ffab5616748f2"
+  "version": "0.11.0",
+  "notes": "Nueva ventana de Configuración con pestañas: Proveedores IA, Prompts editables con restauración (se guardan en datos/prompts.json y se usan de verdad) y Biblioteca de estilos integrada. Análisis de estilo detallado (v2). Diálogos modales con foco. Múltiples modelos con reintentos.",
+  "date": "2026-12-04T07:42:59.096Z",
+  "bytes": 92583,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.11.0/XtremeVideoEdition-update-0.11.0.zip",
+  "sha256": "b5d4421e40b7b270e196b6222f82b8214ef657922394559967019cd3f0276c2e"
 }
