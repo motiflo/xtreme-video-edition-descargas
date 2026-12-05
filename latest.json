@@ -1,8 +1,8 @@
 {
-  "version": "0.12.46",
-  "notes": "v0.12.46 — el fundido de audio luce y se edita como las transiciones de vídeo.  - El cruce entre dos audios de la misma pista se muestra con el mismo bloque amarillo con curvas y duración («2,00 s») que las transiciones de V1. - Arrastra su borde izquierdo para cambiar la duración del fundido: al alargar se descubre la cabeza del audio siguiente, igual que en vídeo. ",
-  "date": "2026-12-04T23:24:06.716Z",
-  "bytes": 197113,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.46/XtremeVideoEdition-update-0.12.46.zip",
-  "sha256": "922a9ba594f28cd491a91dce64dcd80125d7a3afd3465ed8cada3ce235b434e0"
+  "version": "0.12.47",
+  "notes": "v0.12.47 — el Montaje automático propone la música.  - Al terminar el montaje, la app propone el audio que debe llevar el vídeo: qué música (género, BPM y estructura sincronizada con los cortes), efectos de sonido y el prompt listo en inglés y castellano para un generador externo (Suno, ElevenLabs…; la app no genera audio). - La propuesta va acorde al estilo elegido (si el estilo aprendió «rock/pop energético, corta al beat», la música sigue esa línea). - Nueva casilla «Propone",
+  "date": "2026-12-05T10:21:48.492Z",
+  "bytes": 197572,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.47/XtremeVideoEdition-update-0.12.47.zip",
+  "sha256": "60871bf847fdb9b393f3a74d2d56e21c07133d537874311b843e898b0bae1bec"
 }
