@@ -1,8 +1,8 @@
 {
-  "version": "0.12.53",
-  "notes": "Medios del proyecto: botón \"☑ Todo\" y Ctrl+A para seleccionar todos los vídeos de una vez, Mayús+clic para rangos. Acciones sobre la selección: añadir a la línea de tiempo, analizar y eliminar del proyecto con confirmación (no borra los archivos del disco). ",
-  "date": "2026-12-06T17:07:46.148Z",
-  "bytes": 205427,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.53/XtremeVideoEdition-update-0.12.53.zip",
-  "sha256": "2f9bf3081cfdf7f61d71da2c984beefba769b0b61ff25555bbdd6a081947dbd9"
+  "version": "0.12.54",
+  "notes": "v0.12.54 — barra de estado del análisis con % y ETA  - Al analizar varios vídeos con la IA (Analizar selección y Montaje automático), la barra de estado muestra \"Analizando 49/95 · 52 % · quedan ~8 min · GH012912.MP4\" con una barra de progreso, igual que el clasificador de vídeos. ",
+  "date": "2026-12-06T17:25:24.255Z",
+  "bytes": 205709,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.54/XtremeVideoEdition-update-0.12.54.zip",
+  "sha256": "1deb82e1e43547d5c038a0f84aaed66aea4f9c51fe3ffa7cc99238ba702eb31a"
 }
