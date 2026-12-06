@@ -1,8 +1,8 @@
 {
-  "version": "0.12.48",
-  "notes": "Clasificador de vídeos de una carpeta (menú IA): la IA mira fotogramas de cada vídeo, decide el tipo de carrera (trail, canicross o los que escribas) y COPIA cada vídeo a su subcarpeta. Los originales no se mueven. Dorsal opcional: los vídeos donde se lea ese número se copian también a dorsal-N. Resumen con conteos y botón Detener. ",
-  "date": "2026-12-06T15:44:09.754Z",
-  "bytes": 201527,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.48/XtremeVideoEdition-update-0.12.48.zip",
-  "sha256": "0615db4912163bf9f5b130641d8427dfea3ce72df83bfd124984e8f7a5c997fc"
+  "version": "0.12.49",
+  "notes": "Clasificador mejorado: antes de empezar ves cuántos vídeos se procesarán y el prompt completo (editable). Barra de progreso con porcentaje y tiempo restante. Los vídeos no identificados se copian a \"revisión manual\". Las clasificaciones se recuerdan: repetir no vuelve a enviar a la IA. Tipos por defecto: carrera humana y canicross. ",
+  "date": "2026-12-06T16:03:27.012Z",
+  "bytes": 202889,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.49/XtremeVideoEdition-update-0.12.49.zip",
+  "sha256": "dc32f2a42b6648cbb016f691858a55a8984ffa1e5b0bf6ef1fbd758385e793b7"
 }
