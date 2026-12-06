@@ -1,8 +1,8 @@
 {
-  "version": "0.12.47",
-  "notes": "v0.12.47 — el Montaje automático propone la música.  - Al terminar el montaje, la app propone el audio que debe llevar el vídeo: qué música (género, BPM y estructura sincronizada con los cortes), efectos de sonido y el prompt listo en inglés y castellano para un generador externo (Suno, ElevenLabs…; la app no genera audio). - La propuesta va acorde al estilo elegido (si el estilo aprendió «rock/pop energético, corta al beat», la música sigue esa línea). - Nueva casilla «Propone",
-  "date": "2026-12-05T10:21:48.492Z",
-  "bytes": 197572,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.47/XtremeVideoEdition-update-0.12.47.zip",
-  "sha256": "60871bf847fdb9b393f3a74d2d56e21c07133d537874311b843e898b0bae1bec"
+  "version": "0.12.48",
+  "notes": "Clasificador de vídeos de una carpeta (menú IA): la IA mira fotogramas de cada vídeo, decide el tipo de carrera (trail, canicross o los que escribas) y COPIA cada vídeo a su subcarpeta. Los originales no se mueven. Dorsal opcional: los vídeos donde se lea ese número se copian también a dorsal-N. Resumen con conteos y botón Detener. ",
+  "date": "2026-12-06T15:44:09.754Z",
+  "bytes": 201527,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.48/XtremeVideoEdition-update-0.12.48.zip",
+  "sha256": "0615db4912163bf9f5b130641d8427dfea3ce72df83bfd124984e8f7a5c997fc"
 }
