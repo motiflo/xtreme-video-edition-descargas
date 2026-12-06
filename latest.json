@@ -1,8 +1,8 @@
 {
-  "version": "0.12.49",
-  "notes": "Clasificador mejorado: antes de empezar ves cuántos vídeos se procesarán y el prompt completo (editable). Barra de progreso con porcentaje y tiempo restante. Los vídeos no identificados se copian a \"revisión manual\". Las clasificaciones se recuerdan: repetir no vuelve a enviar a la IA. Tipos por defecto: carrera humana y canicross. ",
-  "date": "2026-12-06T16:03:27.012Z",
-  "bytes": 202889,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.49/XtremeVideoEdition-update-0.12.49.zip",
-  "sha256": "dc32f2a42b6648cbb016f691858a55a8984ffa1e5b0bf6ef1fbd758385e793b7"
+  "version": "0.12.50",
+  "notes": "Clasificador: botón \"Reintentar fallidos (N)\" al terminar, que reenvía SOLO los vídeos que fallaron (los errores no se guardan; los ya clasificados no se reanalizan). Además, cuando la cuota de Gemini se satura, la app espera a que el modelo despierte (hasta 90 s) en vez de fallar al instante, en todas las funciones de IA. ",
+  "date": "2026-12-06T16:19:20.951Z",
+  "bytes": 203387,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.50/XtremeVideoEdition-update-0.12.50.zip",
+  "sha256": "9ccd0c0f054b4b34e081bb06247a5690c0db81c015d0850e27dabf627ebbe9bb"
 }
