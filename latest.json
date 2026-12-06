@@ -1,8 +1,8 @@
 {
-  "version": "0.12.51",
-  "notes": "Clasificador: antes de analizar un vídeo comprueba si ya tiene copia en alguna carpeta de destino; si ya estaba, lo salta sin IA ni copia y lo cuenta como \"ya clasificado\". Las copias dentro de las carpetas de destino se ignoran al recorrer la carpeta. ",
-  "date": "2026-12-06T16:27:57.541Z",
-  "bytes": 204348,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.51/XtremeVideoEdition-update-0.12.51.zip",
-  "sha256": "4759c24cc940bd8a3a3f25a5a5f59cb64e553c7d75f4ea8960e07aec3fd501d5"
+  "version": "0.12.52",
+  "notes": "Montaje automático: cada punto clave que elige la IA deja ahora un margen antes y después (por defecto 1 s, ajustable de 0 a 10 s en la ventana del montaje y se recuerda) para poder mezclar bien los vídeos. Nunca se sale de los límites del vídeo. También se aplica en \"Proponer edición\". ",
+  "date": "2026-12-06T16:54:26.157Z",
+  "bytes": 204658,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.52/XtremeVideoEdition-update-0.12.52.zip",
+  "sha256": "fce3d0f2602af14e4f06b771726fb2062a2c46ea5db407ed15b90932a878a921"
 }
