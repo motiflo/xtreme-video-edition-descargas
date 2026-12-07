@@ -1,8 +1,8 @@
 {
-  "version": "0.12.54",
-  "notes": "v0.12.54 — barra de estado del análisis con % y ETA  - Al analizar varios vídeos con la IA (Analizar selección y Montaje automático), la barra de estado muestra \"Analizando 49/95 · 52 % · quedan ~8 min · GH012912.MP4\" con una barra de progreso, igual que el clasificador de vídeos. ",
-  "date": "2026-12-06T17:25:24.255Z",
-  "bytes": 205709,
-  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.54/XtremeVideoEdition-update-0.12.54.zip",
-  "sha256": "1deb82e1e43547d5c038a0f84aaed66aea4f9c51fe3ffa7cc99238ba702eb31a"
+  "version": "0.12.55",
+  "notes": "v0.12.55 — prompt del análisis visible y editable  - Al pulsar \"Analizar (Gemini)\" o \"Analizar selección\", la confirmación enseña el prompt exacto que se enviará a Gemini: puedes editarlo solo para esa vez, restaurar el original o cancelar. Se recuerda tu última edición. ",
+  "date": "2026-12-07T21:24:40.976Z",
+  "bytes": 206242,
+  "url": "https://github.com/motiflo/xtreme-video-edition-descargas/releases/download/v0.12.55/XtremeVideoEdition-update-0.12.55.zip",
+  "sha256": "de8387b85850de4c879812cca46232fb635bbad7b2e08d298ab22bf273fbc6ac"
 }
